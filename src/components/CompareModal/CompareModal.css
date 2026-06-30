@@ -134,6 +134,38 @@
   margin-top: 0.2rem;
 }
 
+/* Columna del ganador general */
+.compare-table__product-col--winner {
+  border-top: 3px solid var(--color-accent);
+  background: rgba(198, 255, 61, 0.04);
+}
+
+/* Badge "★ GANADOR" arriba de la imagen */
+.compare-table__ganador-badge {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.2rem 0.55rem;
+  background: var(--color-accent);
+  color: #0B0D10;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+/* Contador de victorias debajo del modelo */
+.compare-table__wins-count {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 /* ---- Filas alternadas ---- */
 tbody tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.025);
@@ -177,6 +209,18 @@ tbody tr:nth-child(even) {
   background: rgba(198, 255, 61, 0.07);
   border-left: 2px solid rgba(198, 255, 61, 0.25);
   border-right: 2px solid rgba(198, 255, 61, 0.25);
+}
+
+/* Etiqueta "↓ más barato" / "↑ más RAM" dentro de la celda ganadora */
+.compare-cell__label {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  opacity: 0.75;
 }
 
 /* Sin stock */

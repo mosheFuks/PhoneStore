@@ -38,6 +38,16 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
   const hayRAM = seleccionados.some(p => p.ram)
   const hayStorage = seleccionados.some(p => p.almacenamiento)
 
+  // Puntaje por producto: 1 punto por cada atributo ganado
+  const wins = seleccionados.map(p => {
+    let w = 0
+    if (esMejorPrecio(p)) w++
+    if (hayRAM && esMejorRAM(p)) w++
+    if (hayStorage && esMejorStorage(p)) w++
+    return w
+  })
+  const maxWins = Math.max(...wins)
+
   function imgFallback(e: React.SyntheticEvent<HTMLImageElement>, marca: string) {
     const t = e.currentTarget
     if (!t.src.includes('/images/marcas/')) {
@@ -70,18 +80,30 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
             <thead>
               <tr>
                 <th className="compare-table__label-col" />
-                {seleccionados.map(p => (
-                  <th key={p.id} className="compare-table__product-col">
-                    <img
-                      src={p.imagen}
-                      alt={p.modelo}
-                      className="compare-table__img"
-                      onError={e => imgFallback(e, p.marca)}
-                    />
-                    <span className="compare-table__brand">{p.marca}</span>
-                    <span className="compare-table__model">{p.modelo}</span>
-                  </th>
-                ))}
+                {seleccionados.map((p, idx) => {
+                  const esGanador = wins[idx] === maxWins && maxWins > 0
+                  return (
+                    <th
+                      key={p.id}
+                      className={`compare-table__product-col${esGanador ? ' compare-table__product-col--winner' : ''}`}
+                    >
+                      {esGanador && (
+                        <span className="compare-table__ganador-badge">★ GANADOR</span>
+                      )}
+                      <img
+                        src={p.imagen}
+                        alt={p.modelo}
+                        className="compare-table__img"
+                        onError={e => imgFallback(e, p.marca)}
+                      />
+                      <span className="compare-table__brand">{p.marca}</span>
+                      <span className="compare-table__model">{p.modelo}</span>
+                      <span className="compare-table__wins-count">
+                        {wins[idx]} victorias
+                      </span>
+                    </th>
+                  )
+                })}
               </tr>
             </thead>
             <tbody>
@@ -93,6 +115,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                     className={`compare-table__cell compare-table__cell--price${esMejorPrecio(p) ? ' compare-table__cell--winner' : ''}`}
                   >
                     ${p.precio}
+                    {esMejorPrecio(p) && <span className="compare-cell__label">↓ más barato</span>}
                   </td>
                 ))}
               </tr>
@@ -106,6 +129,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       className={`compare-table__cell${esMejorRAM(p) ? ' compare-table__cell--winner' : ''}`}
                     >
                       {p.ram ?? '—'}
+                      {esMejorRAM(p) && <span className="compare-cell__label">↑ más RAM</span>}
                     </td>
                   ))}
                 </tr>
@@ -120,6 +144,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       className={`compare-table__cell${esMejorStorage(p) ? ' compare-table__cell--winner' : ''}`}
                     >
                       {p.almacenamiento ?? '—'}
+                      {esMejorStorage(p) && <span className="compare-cell__label">↑ más storage</span>}
                     </td>
                   ))}
                 </tr>
