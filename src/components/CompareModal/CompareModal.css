@@ -82,27 +82,37 @@
 .compare-modal__scroll {
   overflow: auto;
   flex: 1;
-  padding: 0.5rem 0.75rem 1.25rem;
+  padding: 0 0.75rem 1.25rem;
 }
 
 /* ---- Tabla ---- */
 .compare-table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-family: var(--font-body);
   table-layout: fixed;
 }
 
-/* Columna de etiquetas */
+/* Columna de etiquetas — ancha para "ALMACENAMIENTO" */
 .compare-table__label-col {
-  width: 86px;
+  width: 108px;
 }
 
 /* Columna de cada producto */
 .compare-table__product-col {
   text-align: center;
-  padding: 0.875rem 0.4rem;
+  padding: 1rem 0.5rem 0.75rem;
   vertical-align: top;
+  border-top: 3px solid transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: border-top-color 0.15s ease;
+}
+
+/* Columna del ganador: borde lima en la parte superior */
+.compare-table__product-col--winner {
+  border-top-color: var(--color-accent);
+  background: rgba(198, 255, 61, 0.03);
 }
 
 .compare-table__img {
@@ -134,21 +144,15 @@
   margin-top: 0.2rem;
 }
 
-/* Columna del ganador general */
-.compare-table__product-col--winner {
-  border-top: 3px solid var(--color-accent);
-  background: rgba(198, 255, 61, 0.04);
-}
-
 /* Badge "★ GANADOR" arriba de la imagen */
 .compare-table__ganador-badge {
   display: inline-block;
   margin-bottom: 0.5rem;
-  padding: 0.2rem 0.55rem;
+  padding: 0.2rem 0.6rem;
   background: var(--color-accent);
   color: #0B0D10;
   font-family: var(--font-display);
-  font-size: 0.65rem;
+  font-size: 0.62rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   border-radius: 20px;
@@ -159,7 +163,7 @@
 .compare-table__wins-count {
   display: block;
   margin-top: 0.35rem;
-  font-size: 0.65rem;
+  font-size: 0.63rem;
   font-weight: 600;
   color: var(--color-text-secondary);
   letter-spacing: 0.04em;
@@ -167,32 +171,33 @@
 }
 
 /* ---- Filas alternadas ---- */
-tbody tr:nth-child(even) {
+tbody tr:nth-child(even) .compare-table__cell,
+tbody tr:nth-child(even) .compare-table__attr {
   background: rgba(255, 255, 255, 0.025);
 }
 
 /* Celda de atributo (izquierda) */
 .compare-table__attr {
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 600;
   color: var(--color-text-secondary);
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   vertical-align: middle;
-  padding: 0.65rem 0.4rem 0.65rem 0;
-  white-space: nowrap;
-  line-height: 1.3;
+  padding: 0.7rem 0.5rem 0.7rem 0;
+  line-height: 1.4;
+  word-break: break-word;
 }
 
 /* Celda de dato */
 .compare-table__cell {
   text-align: center;
   vertical-align: middle;
-  padding: 0.65rem 0.4rem;
+  padding: 0.7rem 0.5rem;
   font-size: 0.88rem;
   color: var(--color-text);
   border-top: 1px solid rgba(255, 255, 255, 0.05);
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 /* Precio (mayor peso visual) */
@@ -202,25 +207,23 @@ tbody tr:nth-child(even) {
   font-weight: 800;
 }
 
-/* Ganador: lima + fondo sutil */
+/* Ganador: fondo sutil + texto lima */
 .compare-table__cell--winner {
   color: var(--color-accent);
   font-weight: 600;
-  background: rgba(198, 255, 61, 0.07);
-  border-left: 2px solid rgba(198, 255, 61, 0.25);
-  border-right: 2px solid rgba(198, 255, 61, 0.25);
+  background: rgba(198, 255, 61, 0.06);
 }
 
 /* Etiqueta "↓ más barato" / "↑ más RAM" dentro de la celda ganadora */
 .compare-cell__label {
   display: block;
   margin-top: 0.2rem;
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--color-accent);
-  opacity: 0.75;
+  opacity: 0.7;
 }
 
 /* Sin stock */
