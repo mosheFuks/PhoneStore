@@ -4,9 +4,12 @@ import './ProductGrid.css'
 
 interface ProductGridProps {
   productos: Producto[]
+  estaSeleccionado: (id: string) => boolean
+  onToggleComparar: (producto: Producto) => void
+  estaLleno: boolean
 }
 
-function ProductGrid({ productos }: ProductGridProps) {
+function ProductGrid({ productos, estaSeleccionado, onToggleComparar, estaLleno }: ProductGridProps) {
   if (productos.length === 0) {
     return (
       <p className="product-grid__empty">No se encontraron productos.</p>
@@ -15,9 +18,18 @@ function ProductGrid({ productos }: ProductGridProps) {
 
   return (
     <div className="product-grid">
-      {productos.map(producto => (
-        <ProductCard key={producto.id} producto={producto} />
-      ))}
+      {productos.map(producto => {
+        const seleccionado = estaSeleccionado(producto.id)
+        return (
+          <ProductCard
+            key={producto.id}
+            producto={producto}
+            seleccionado={seleccionado}
+            compararDeshabilitado={estaLleno && !seleccionado}
+            onToggleComparar={onToggleComparar}
+          />
+        )
+      })}
     </div>
   )
 }

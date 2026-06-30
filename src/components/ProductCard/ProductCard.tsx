@@ -4,9 +4,17 @@ import './ProductCard.css'
 
 interface ProductCardProps {
   producto: Producto
+  seleccionado?: boolean
+  compararDeshabilitado?: boolean
+  onToggleComparar?: (producto: Producto) => void
 }
 
-function ProductCard({ producto }: ProductCardProps) {
+function ProductCard({
+  producto,
+  seleccionado = false,
+  compararDeshabilitado = false,
+  onToggleComparar,
+}: ProductCardProps) {
   const [selectedColor, setSelectedColor] = useState(producto.colores[0])
   const [imgError, setImgError] = useState(false)
 
@@ -15,7 +23,7 @@ function ProductCard({ producto }: ProductCardProps) {
     : producto.imagen
 
   return (
-    <article className="product-card">
+    <article className={`product-card${seleccionado ? ' product-card--selected' : ''}`}>
       <div className="product-card__image-wrapper">
         <img
           src={imgSrc}
@@ -63,6 +71,18 @@ function ProductCard({ producto }: ProductCardProps) {
             <span key={c} className="spec-item">{c}</span>
           ))}
         </div>
+
+        {onToggleComparar && (
+          <button
+            className={`compare-btn${seleccionado ? ' compare-btn--active' : ''}${compararDeshabilitado ? ' compare-btn--disabled' : ''}`}
+            onClick={() => onToggleComparar(producto)}
+            disabled={compararDeshabilitado}
+            aria-pressed={seleccionado}
+            aria-label={seleccionado ? 'Quitar de comparar' : 'Agregar a comparar'}
+          >
+            {seleccionado ? '✓ Comparando' : compararDeshabilitado ? 'Máx. 3' : '+ Comparar'}
+          </button>
+        )}
       </div>
     </article>
   )

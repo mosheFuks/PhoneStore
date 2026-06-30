@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useProducts } from './hooks/useProducts'
+import { useCompare } from './hooks/useCompare'
 import type { Filtros } from './data/types'
 import Filters from './components/Filters/Filters'
 import ProductGrid from './components/ProductGrid/ProductGrid'
@@ -16,6 +17,7 @@ const filtrosIniciales: Filtros = {
 function App() {
   const [filtros, setFiltros] = useState<Filtros>(filtrosIniciales)
   const { productos, categorias, marcas, precioMaxGlobal } = useProducts(filtros)
+  const compare = useCompare()
 
   return (
     <div className="app">
@@ -26,7 +28,12 @@ function App() {
         marcas={marcas}
         precioMaxGlobal={precioMaxGlobal}
       />
-      <ProductGrid productos={productos} />
+      <ProductGrid
+        productos={productos}
+        estaSeleccionado={compare.estaSeleccionado}
+        onToggleComparar={compare.toggleComparar}
+        estaLleno={compare.estaLleno()}
+      />
     </div>
   )
 }
