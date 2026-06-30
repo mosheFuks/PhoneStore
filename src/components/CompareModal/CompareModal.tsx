@@ -1,0 +1,176 @@
+import { useEffect } from 'react'
+import type { Producto } from '../../data/types'
+import './CompareModal.css'
+
+interface CompareModalProps {
+  seleccionados: Producto[]
+  onClose: () => void
+}
+
+function parseGB(val?: string): number {
+  if (!val) return 0
+  return parseInt(val, 10)
+}
+
+function CompareModal({ seleccionados, onClose }: CompareModalProps) {
+  useEffect(() => {
+    document.body.style.overflow = 'hidden'
+    return () => { document.body.style.overflow = '' }
+  }, [])
+
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [onClose])
+
+  const precioMin = Math.min(...seleccionados.map(p => p.precio))
+  const ramMax = Math.max(...seleccionados.map(p => parseGB(p.ram)))
+  const storageMax = Math.max(...seleccionados.map(p => parseGB(p.almacenamiento)))
+
+  const esMejorPrecio = (p: Producto) => p.precio === precioMin
+  const esMejorRAM = (p: Producto) => parseGB(p.ram) > 0 && parseGB(p.ram) === ramMax
+  const esMejorStorage = (p: Producto) =>
+    parseGB(p.almacenamiento) > 0 && parseGB(p.almacenamiento) === storageMax
+
+  const hayRAM = seleccionados.some(p => p.ram)
+  const hayStorage = seleccionados.some(p => p.almacenamiento)
+
+  function imgFallback(e: React.SyntheticEvent<HTMLImageElement>, marca: string) {
+    const t = e.currentTarget
+    if (!t.src.includes('/images/marcas/')) {
+      t.src = `/images/marcas/${marca.toLowerCase()}.png`
+    }
+  }
+
+  return (
+    <div className="compare-modal__backdrop" onClick={onClose}>
+      <div
+        className="compare-modal"
+        onClick={e => e.stopPropagation()}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Comparar productos"
+      >
+        <div className="compare-modal__header">
+          <h2 className="compare-modal__title">Comparar</h2>
+          <button
+            className="compare-modal__close"
+            onClick={onClose}
+            aria-label="Cerrar comparador"
+          >
+            ×
+          </button>
+        </div>
+
+        <div className="compare-modal__scroll">
+          <table className="compare-table">
+            <thead>
+              <tr>
+                <th className="compare-table__label-col" />
+                {seleccionados.map(p => (
+                  <th key={p.id} className="compare-table__product-col">
+                    <img
+                      src={p.imagen}
+                      alt={p.modelo}
+                      className="compare-table__img"
+                      onError={e => imgFallback(e, p.marca)}
+                    />
+                    <span className="compare-table__brand">{p.marca}</span>
+                    <span className="compare-table__model">{p.modelo}</span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="compare-table__attr">Precio</td>
+                {seleccionados.map(p => (
+                  <td
+                    key={p.id}
+                    className={`compare-table__cell compare-table__cell--price${esMejorPrecio(p) ? ' compare-table__cell--winner' : ''}`}
+                  >
+                    ${p.precio}
+                  </td>
+                ))}
+              </tr>
+
+              {hayRAM && (
+                <tr>
+                  <td className="compare-table__attr">RAM</td>
+                  {seleccionados.map(p => (
+                    <td
+                      key={p.id}
+                      className={`compare-table__cell${esMejorRAM(p) ? ' compare-table__cell--winner' : ''}`}
+                    >
+                      {p.ram ?? '—'}
+                    </td>
+                  ))}
+                </tr>
+              )}
+
+              {hayStorage && (
+                <tr>
+                  <td className="compare-table__attr">Almacenamiento</td>
+                  {seleccionados.map(p => (
+                    <td
+                      key={p.id}
+                      className={`compare-table__cell${esMejorStorage(p) ? ' compare-table__cell--winner' : ''}`}
+                    >
+                      {p.almacenamiento ?? '—'}
+                    </td>
+                  ))}
+                </tr>
+              )}
+
+              <tr>
+                <td className="compare-table__attr">Disponibilidad</td>
+                {seleccionados.map(p => (
+                  <td
+                    key={p.id}
+                    className={`compare-table__cell${p.stock ? ' compare-table__cell--winner' : ' compare-table__cell--bad'}`}
+                  >
+                    {p.stock ? 'En stock' : 'Sin stock'}
+                  </td>
+                ))}
+              </tr>
+
+              <tr>
+                <td className="compare-table__attr">Categoría</td>
+                {seleccionados.map(p => (
+                  <td key={p.id} className="compare-table__cell compare-table__cell--muted">
+                    {p.categoria}
+                  </td>
+                ))}
+              </tr>
+
+              <tr>
+                <td className="compare-table__attr">Colores</td>
+                {seleccionados.map(p => (
+                  <td key={p.id} className="compare-table__cell compare-table__cell--muted">
+                    {p.colores.join(', ')}
+                  </td>
+                ))}
+              </tr>
+
+              <tr>
+                <td className="compare-table__attr">Características</td>
+                {seleccionados.map(p => (
+                  <td key={p.id} className="compare-table__cell">
+                    <ul className="compare-table__features">
+                      {p.caracteristicas.map((c, i) => <li key={i}>{c}</li>)}
+                    </ul>
+                  </td>
+                ))}
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default CompareModal
