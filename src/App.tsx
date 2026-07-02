@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useProducts } from './hooks/useProducts'
 import { useCompare } from './hooks/useCompare'
 import type { Filtros } from './data/types'
+import Header from './components/Header/Header'
 import Filters from './components/Filters/Filters'
 import ProductGrid from './components/ProductGrid/ProductGrid'
 import CompareBar from './components/CompareBar/CompareBar'
@@ -24,6 +25,7 @@ function App() {
 
   return (
     <div className="app">
+      <Header />
       <Filters
         filtros={filtros}
         onChange={setFiltros}

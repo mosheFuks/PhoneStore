@@ -1,6 +1,6 @@
 .app {
   min-height: 100dvh;
-  padding: 0.5rem 0.5rem 5rem; /* 5rem de padding inferior para la CompareBar */
+  padding: 0.5rem 0.5rem 5rem;
 }
 
 @media (min-width: 600px) {
@@ -11,7 +11,7 @@
 
 @media (min-width: 1024px) {
   .app {
-    padding: 1rem;
+    padding: 1rem 1rem 5rem;
     max-width: 1600px;
     margin: 0 auto;
   }

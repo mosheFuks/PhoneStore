@@ -47,6 +47,7 @@ function Filters({ filtros, onChange, categorias, marcas, precioMaxGlobal }: Fil
         <button
           className={`filter-chip${filtros.categoria === '' ? ' filter-chip--active' : ''}`}
           onClick={() => set('categoria', '')}
+          aria-pressed={filtros.categoria === ''}
         >
           Todos
         </button>
@@ -55,6 +56,7 @@ function Filters({ filtros, onChange, categorias, marcas, precioMaxGlobal }: Fil
             key={cat}
             className={`filter-chip${filtros.categoria === cat ? ' filter-chip--active' : ''}`}
             onClick={() => set('categoria', cat)}
+            aria-pressed={filtros.categoria === cat}
           >
             {cat.charAt(0).toUpperCase() + cat.slice(1)}
           </button>
@@ -65,6 +67,7 @@ function Filters({ filtros, onChange, categorias, marcas, precioMaxGlobal }: Fil
         <button
           className={`filter-chip${filtros.marca === '' ? ' filter-chip--active' : ''}`}
           onClick={() => set('marca', '')}
+          aria-pressed={filtros.marca === ''}
         >
           Todas las marcas
         </button>
@@ -73,6 +76,7 @@ function Filters({ filtros, onChange, categorias, marcas, precioMaxGlobal }: Fil
             key={marca}
             className={`filter-chip${filtros.marca === marca ? ' filter-chip--active' : ''}`}
             onClick={() => set('marca', marca)}
+            aria-pressed={filtros.marca === marca}
           >
             {marca}
           </button>
