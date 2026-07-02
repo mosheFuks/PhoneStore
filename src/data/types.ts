@@ -12,7 +12,8 @@ export interface Producto {
   precio: number
   stock: boolean
   caracteristicas: string[]
-  imagen: string
+  imagen?: string
+  garantia?: string
 }
 
 export interface Filtros {

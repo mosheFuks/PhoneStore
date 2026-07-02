@@ -7,8 +7,8 @@ function colorSlug(color: string): string {
   return color.toLowerCase().replace(/\s+/g, '-')
 }
 
-function colorImageSrc(imagen: string, id: string, color: string): string {
-  if (!color) return imagen
+function colorImageSrc(imagen: string | undefined, id: string, color: string): string {
+  if (!color || !imagen) return imagen ?? ''
   const lastSlash = imagen.lastIndexOf('/')
   const dotIdx = imagen.lastIndexOf('.')
   const dir = imagen.slice(0, lastSlash + 1)
@@ -30,7 +30,7 @@ function ProductCard({
   onToggleComparar,
 }: ProductCardProps) {
   const [selectedColor, setSelectedColor] = useState(producto.colores[0] ?? '')
-  const [imgStage, setImgStage] = useState(0)
+  const [imgStage, setImgStage] = useState(producto.imagen ? 0 : 2)
 
 
   // stage 0: imagen por color  /images/productos/{id}-{color}.{ext}
