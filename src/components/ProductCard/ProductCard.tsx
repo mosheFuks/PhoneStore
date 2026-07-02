@@ -7,6 +7,11 @@ function colorSlug(color: string): string {
   return color.toLowerCase().replace(/\s+/g, '-')
 }
 
+function colorImageSrc(imagen: string, id: string, color: string): string {
+  const ext = imagen.slice(imagen.lastIndexOf('.'))
+  return `/images/productos/${id}-${colorSlug(color)}${ext}`
+}
+
 interface ProductCardProps {
   producto: Producto
   seleccionado?: boolean
@@ -24,13 +29,13 @@ function ProductCard({
   const [imgStage, setImgStage] = useState(0)
 
 
-  // stage 0: imagen por color  /images/productos/{id}-{color}.jpg
-  // stage 1: imagen base       /images/productos/{id}.jpg
+  // stage 0: imagen por color  /images/productos/{id}-{color}.{ext}
+  // stage 1: imagen base       producto.imagen
   // stage 2: logo de marca     /images/marcas/{marca}.png
   // stage 3: placeholder CSS
   const imgSrc =
     imgStage === 0
-      ? `/images/productos/${producto.id}-${colorSlug(selectedColor)}.jpg`
+      ? colorImageSrc(producto.imagen, producto.id, selectedColor)
       : imgStage === 1
         ? producto.imagen
         : `/images/marcas/${producto.marca.toLowerCase()}.png`

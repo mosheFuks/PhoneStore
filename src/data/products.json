@@ -52,6 +52,19 @@
     "imagen": "/images/productos/iphone-15-128.jpg"
   },
   {
+    "id": "iphone-16-128",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPhone 16",
+    "ram": "6GB",
+    "almacenamiento": "128GB",
+    "colores": ["Negro", "Ultramarine", "Verde", "Amarillo", "Rosa"],
+    "precio": 580,
+    "stock": true,
+    "caracteristicas": ["Cámara dual 48MP", "Chip A16 Bionic", "Dynamic Island", "USB-C", "5G"],
+    "imagen": "/images/productos/iphone-16-128-ultramarine.png"
+  },
+  {
     "id": "samsung-a54-128",
     "categoria": "celular",
     "marca": "Samsung",
