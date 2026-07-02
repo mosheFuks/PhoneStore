@@ -13,6 +13,43 @@ function parseGB(val?: string): number {
   return parseInt(val, 10)
 }
 
+function minPrecio(p: Producto): number {
+  return Math.min(...p.variantes.map(v => v.precio))
+}
+
+function maxRAM(p: Producto): number {
+  return Math.max(...p.variantes.map(v => parseGB(v.ram)))
+}
+
+function maxStorage(p: Producto): number {
+  return Math.max(...p.variantes.map(v => parseGB(v.almacenamiento)))
+}
+
+function displayPrecio(p: Producto): string {
+  const prices = p.variantes.map(v => v.precio)
+  const min = Math.min(...prices)
+  const max = Math.max(...prices)
+  return min === max ? `$${min}` : `Desde $${min}`
+}
+
+function displayRAM(p: Producto): string {
+  const rams = [...new Set(p.variantes.map(v => v.ram).filter((r): r is string => Boolean(r)))]
+  return rams.length > 0 ? rams.join(' / ') : '—'
+}
+
+function displayStorage(p: Producto): string {
+  const storages = [...new Set(p.variantes.map(v => v.almacenamiento).filter((s): s is string => Boolean(s)))]
+  return storages.length > 0 ? storages.join(' / ') : '—'
+}
+
+function displayColors(p: Producto): string {
+  return [...new Set(p.variantes.flatMap(v => v.colores))].join(', ')
+}
+
+function hasStock(p: Producto): boolean {
+  return p.variantes.some(v => v.stock)
+}
+
 function CompareModal({ seleccionados, onClose }: CompareModalProps) {
   useEffect(() => {
     document.body.style.overflow = 'hidden'
@@ -27,19 +64,18 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
     return () => document.removeEventListener('keydown', onKey)
   }, [onClose])
 
-  const precioMin = Math.min(...seleccionados.map(p => p.precio))
-  const ramMax = Math.max(...seleccionados.map(p => parseGB(p.ram)))
-  const storageMax = Math.max(...seleccionados.map(p => parseGB(p.almacenamiento)))
+  const precioMinGlobal = Math.min(...seleccionados.map(minPrecio))
+  const ramMaxGlobal = Math.max(...seleccionados.map(maxRAM))
+  const storageMaxGlobal = Math.max(...seleccionados.map(maxStorage))
 
-  const esMejorPrecio = (p: Producto) => p.precio === precioMin
-  const esMejorRAM = (p: Producto) => parseGB(p.ram) > 0 && parseGB(p.ram) === ramMax
+  const esMejorPrecio = (p: Producto) => minPrecio(p) === precioMinGlobal
+  const esMejorRAM = (p: Producto) => maxRAM(p) > 0 && maxRAM(p) === ramMaxGlobal
   const esMejorStorage = (p: Producto) =>
-    parseGB(p.almacenamiento) > 0 && parseGB(p.almacenamiento) === storageMax
+    maxStorage(p) > 0 && maxStorage(p) === storageMaxGlobal
 
-  const hayRAM = seleccionados.some(p => p.ram)
-  const hayStorage = seleccionados.some(p => p.almacenamiento)
+  const hayRAM = seleccionados.some(p => p.variantes.some(v => v.ram))
+  const hayStorage = seleccionados.some(p => p.variantes.some(v => v.almacenamiento))
 
-  // Puntaje por producto: 1 punto por cada atributo ganado
   const wins = seleccionados.map(p => {
     let w = 0
     if (esMejorPrecio(p)) w++
@@ -60,7 +96,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
   function getImgSrc(p: Producto): string {
     const stage = imgStages[p.id] ?? 0
     return stage === 0
-      ? p.imagen
+      ? (p.imagen ?? '')
       : `/images/marcas/${p.marca.toLowerCase()}.png`
   }
 
@@ -118,7 +154,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       </span>
                       <a
                         className="compare-table__wsp-btn"
-                        href={buildWhatsappLink(p, p.colores[0])}
+                        href={buildWhatsappLink(p, p.variantes[0], p.variantes[0].colores[0] ?? '')}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`Consultar por ${p.modelo} en WhatsApp`}
@@ -138,7 +174,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                     key={p.id}
                     className={`compare-table__cell compare-table__cell--price${esMejorPrecio(p) ? ' compare-table__cell--winner' : ''}`}
                   >
-                    ${p.precio}
+                    {displayPrecio(p)}
                     {esMejorPrecio(p) && <span className="compare-cell__label">↓ más barato</span>}
                   </td>
                 ))}
@@ -152,7 +188,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       key={p.id}
                       className={`compare-table__cell${esMejorRAM(p) ? ' compare-table__cell--winner' : ''}`}
                     >
-                      {p.ram ?? '—'}
+                      {displayRAM(p)}
                       {esMejorRAM(p) && <span className="compare-cell__label">↑ más RAM</span>}
                     </td>
                   ))}
@@ -167,7 +203,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       key={p.id}
                       className={`compare-table__cell${esMejorStorage(p) ? ' compare-table__cell--winner' : ''}`}
                     >
-                      {p.almacenamiento ?? '—'}
+                      {displayStorage(p)}
                       {esMejorStorage(p) && <span className="compare-cell__label">↑ más storage</span>}
                     </td>
                   ))}
@@ -179,9 +215,9 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                 {seleccionados.map(p => (
                   <td
                     key={p.id}
-                    className={`compare-table__cell${p.stock ? ' compare-table__cell--winner' : ' compare-table__cell--bad'}`}
+                    className={`compare-table__cell${hasStock(p) ? ' compare-table__cell--winner' : ' compare-table__cell--bad'}`}
                   >
-                    {p.stock ? 'En stock' : 'Sin stock'}
+                    {hasStock(p) ? 'En stock' : 'Sin stock'}
                   </td>
                 ))}
               </tr>
@@ -199,7 +235,7 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                 <td className="compare-table__attr">Colores</td>
                 {seleccionados.map(p => (
                   <td key={p.id} className="compare-table__cell compare-table__cell--muted">
-                    {p.colores.join(', ')}
+                    {displayColors(p)}
                   </td>
                 ))}
               </tr>
@@ -208,9 +244,11 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                 <td className="compare-table__attr">Características</td>
                 {seleccionados.map(p => (
                   <td key={p.id} className="compare-table__cell">
-                    <ul className="compare-table__features">
-                      {p.caracteristicas.map((c, i) => <li key={i}>{c}</li>)}
-                    </ul>
+                    {p.caracteristicas.length > 0 ? (
+                      <ul className="compare-table__features">
+                        {p.caracteristicas.map((c, i) => <li key={i}>{c}</li>)}
+                      </ul>
+                    ) : '—'}
                   </td>
                 ))}
               </tr>

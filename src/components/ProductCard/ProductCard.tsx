@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { Producto } from '../../data/types'
+import type { Producto, Variante } from '../../data/types'
 import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './ProductCard.css'
 
@@ -29,14 +29,64 @@ function ProductCard({
   compararDeshabilitado = false,
   onToggleComparar,
 }: ProductCardProps) {
-  const [selectedColor, setSelectedColor] = useState(producto.colores[0] ?? '')
+  const { variantes } = producto
+
+  // Unique RAM values across all variants
+  const uniqueRAMs = [...new Set(variantes.map(v => v.ram ?? ''))].filter(Boolean)
+  const showRAMButtons = uniqueRAMs.length > 1
+
+  const [selectedRam, setSelectedRam] = useState(variantes[0].ram ?? '')
+  const [selectedAlmacenamiento, setSelectedAlmacenamiento] = useState(variantes[0].almacenamiento ?? '')
+  const [selectedColor, setSelectedColor] = useState(variantes[0].colores[0] ?? '')
   const [imgStage, setImgStage] = useState(producto.imagen ? 0 : 2)
 
+  // Variants that match selected RAM
+  const filteredByRAM = variantes.filter(v =>
+    !showRAMButtons || (v.ram ?? '') === selectedRam
+  )
 
-  // stage 0: imagen por color  /images/productos/{id}-{color}.{ext}
-  // stage 1: imagen base       producto.imagen
-  // stage 2: logo de marca     /images/marcas/{marca}.png
-  // stage 3: placeholder CSS
+  // Unique storage values for selected RAM
+  const uniqueStorages = [...new Set(filteredByRAM.map(v => v.almacenamiento ?? ''))].filter(Boolean)
+  const showStorageButtons = uniqueStorages.length > 1
+
+  // Colors for selected RAM + storage
+  const filteredByBoth = filteredByRAM.filter(v =>
+    !showStorageButtons || (v.almacenamiento ?? '') === selectedAlmacenamiento
+  )
+  const availableColors = [...new Set(filteredByBoth.flatMap(v => v.colores))]
+  const showColorButtons = availableColors.length > 1
+
+  // Active variant
+  const activeVariante: Variante = variantes.find(v =>
+    (!showRAMButtons || (v.ram ?? '') === selectedRam) &&
+    (!showStorageButtons || (v.almacenamiento ?? '') === selectedAlmacenamiento) &&
+    v.colores.includes(selectedColor)
+  ) ?? variantes[0]
+
+  function handleRAMSelect(ram: string) {
+    setSelectedRam(ram)
+    const next = variantes.filter(v => (v.ram ?? '') === ram)
+    const nextStorage = next[0]?.almacenamiento ?? ''
+    setSelectedAlmacenamiento(nextStorage)
+    const nextColors = next.filter(v => (v.almacenamiento ?? '') === nextStorage).flatMap(v => v.colores)
+    setSelectedColor(nextColors[0] ?? next[0]?.colores[0] ?? '')
+    setImgStage(producto.imagen ? 0 : 2)
+  }
+
+  function handleStorageSelect(storage: string) {
+    setSelectedAlmacenamiento(storage)
+    const nextColors = variantes
+      .filter(v => (!showRAMButtons || (v.ram ?? '') === selectedRam) && (v.almacenamiento ?? '') === storage)
+      .flatMap(v => v.colores)
+    setSelectedColor(nextColors[0] ?? '')
+    setImgStage(producto.imagen ? 0 : 2)
+  }
+
+  function handleColorSelect(color: string) {
+    setSelectedColor(color)
+    setImgStage(producto.imagen ? 0 : 2)
+  }
+
   const imgSrc =
     imgStage === 0
       ? colorImageSrc(producto.imagen, producto.id, selectedColor)
@@ -59,7 +109,7 @@ function ProductCard({
             {producto.marca[0]}
           </div>
         )}
-        {!producto.stock && (
+        {!activeVariante.stock && (
           <span className="product-card__out-of-stock">Sin stock</span>
         )}
       </div>
@@ -69,22 +119,56 @@ function ProductCard({
         <h2 className="product-card__model">{producto.modelo}</h2>
 
         <div className="product-card__chips">
-          {producto.ram && <span className="chip">{producto.ram} RAM</span>}
-          {producto.almacenamiento && (
-            <span className="chip">{producto.almacenamiento}</span>
-          )}
+          {activeVariante.ram && <span className="chip">{activeVariante.ram} RAM</span>}
+          {activeVariante.almacenamiento && <span className="chip">{activeVariante.almacenamiento}</span>}
           {selectedColor && <span className="chip">{selectedColor}</span>}
         </div>
 
-        <p className="product-card__price">${producto.precio}</p>
+        <p className="product-card__price">${activeVariante.precio}</p>
 
-        {producto.colores.length > 1 && (
+        {showRAMButtons && (
+          <div className="product-card__variants">
+            <span className="product-card__variants-label">RAM</span>
+            <div className="product-card__variant-btns">
+              {uniqueRAMs.map(ram => (
+                <button
+                  key={ram}
+                  className={`variant-btn${selectedRam === ram ? ' variant-btn--active' : ''}`}
+                  onClick={() => handleRAMSelect(ram)}
+                  aria-pressed={selectedRam === ram}
+                >
+                  {ram}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {showStorageButtons && (
+          <div className="product-card__variants">
+            <span className="product-card__variants-label">Storage</span>
+            <div className="product-card__variant-btns">
+              {uniqueStorages.map(s => (
+                <button
+                  key={s}
+                  className={`variant-btn${selectedAlmacenamiento === s ? ' variant-btn--active' : ''}`}
+                  onClick={() => handleStorageSelect(s)}
+                  aria-pressed={selectedAlmacenamiento === s}
+                >
+                  {s}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {showColorButtons && (
           <div className="product-card__colors">
-            {producto.colores.map(color => (
+            {availableColors.map(color => (
               <button
                 key={color}
                 className={`color-btn${selectedColor === color ? ' color-btn--active' : ''}`}
-                onClick={() => { setSelectedColor(color); setImgStage(0) }}
+                onClick={() => handleColorSelect(color)}
                 aria-label={`Color: ${color}`}
                 aria-pressed={selectedColor === color}
               >
@@ -94,15 +178,17 @@ function ProductCard({
           </div>
         )}
 
-        <div className="product-card__specs">
-          {producto.caracteristicas.map(c => (
-            <span key={c} className="spec-item">{c}</span>
-          ))}
-        </div>
+        {producto.caracteristicas.length > 0 && (
+          <div className="product-card__specs">
+            {producto.caracteristicas.map(c => (
+              <span key={c} className="spec-item">{c}</span>
+            ))}
+          </div>
+        )}
 
         <a
           className="whatsapp-btn"
-          href={buildWhatsappLink(producto, selectedColor)}
+          href={buildWhatsappLink(producto, activeVariante, selectedColor)}
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`Consultar por ${producto.modelo} en WhatsApp`}

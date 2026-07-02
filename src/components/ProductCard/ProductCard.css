@@ -113,6 +113,58 @@
   margin-top: 0.6rem;
 }
 
+/* ---- Selectores de variante (RAM / storage) ---- */
+.product-card__variants {
+  margin-top: 0.75rem;
+}
+
+.product-card__variants-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.58rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.product-card__variant-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.variant-btn {
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0 0.65rem;
+  height: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: border-color 0.1s ease, color 0.1s ease;
+  white-space: nowrap;
+}
+
+.variant-btn:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: var(--color-text);
+}
+
+.variant-btn--active {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.variant-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
 /* ---- Selector de colores ---- */
 .product-card__colors {
   display: flex;
