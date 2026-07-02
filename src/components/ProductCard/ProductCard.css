@@ -197,6 +197,34 @@
   outline-offset: 2px;
 }
 
+/* ---- Botón WhatsApp ---- */
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 100%;
+  margin-top: 0.75rem;
+  border-radius: 5px;
+  background: #25D366;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.15s ease;
+}
+
+.whatsapp-btn:hover {
+  opacity: 0.88;
+}
+
+.whatsapp-btn:focus-visible {
+  outline: 2px solid #25D366;
+  outline-offset: 2px;
+}
+
 /* ---- Tarjeta seleccionada para comparar ---- */
 .product-card--selected {
   border-color: rgba(198, 255, 61, 0.4);

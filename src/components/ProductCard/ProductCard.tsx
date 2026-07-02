@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { Producto } from '../../data/types'
+import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './ProductCard.css'
 
 interface ProductCardProps {
@@ -71,6 +72,16 @@ function ProductCard({
             <span key={c} className="spec-item">{c}</span>
           ))}
         </div>
+
+        <a
+          className="whatsapp-btn"
+          href={buildWhatsappLink(producto, selectedColor)}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Consultar por ${producto.modelo} en WhatsApp`}
+        >
+          Consultar por WhatsApp
+        </a>
 
         {onToggleComparar && (
           <button
