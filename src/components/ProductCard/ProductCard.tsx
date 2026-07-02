@@ -3,6 +3,10 @@ import type { Producto } from '../../data/types'
 import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './ProductCard.css'
 
+function colorSlug(color: string): string {
+  return color.toLowerCase().replace(/\s+/g, '-')
+}
+
 interface ProductCardProps {
   producto: Producto
   seleccionado?: boolean
@@ -19,18 +23,26 @@ function ProductCard({
   const [selectedColor, setSelectedColor] = useState(producto.colores[0])
   const [imgStage, setImgStage] = useState(0)
 
-  const imgSrc = imgStage === 0
-    ? producto.imagen
-    : `/images/marcas/${producto.marca.toLowerCase()}.png`
+
+  // stage 0: imagen por color  /images/productos/{id}-{color}.jpg
+  // stage 1: imagen base       /images/productos/{id}.jpg
+  // stage 2: logo de marca     /images/marcas/{marca}.png
+  // stage 3: placeholder CSS
+  const imgSrc =
+    imgStage === 0
+      ? `/images/productos/${producto.id}-${colorSlug(selectedColor)}.jpg`
+      : imgStage === 1
+        ? producto.imagen
+        : `/images/marcas/${producto.marca.toLowerCase()}.png`
 
   return (
     <article className={`product-card${seleccionado ? ' product-card--selected' : ''}`}>
       <div className="product-card__image-wrapper">
-        {imgStage < 2 ? (
+        {imgStage < 3 ? (
           <img
             src={imgSrc}
             alt={`${producto.marca} ${producto.modelo}`}
-            onError={() => setImgStage(s => Math.min(s + 1, 2))}
+            onError={() => setImgStage(s => Math.min(s + 1, 3))}
             className="product-card__image"
           />
         ) : (
@@ -63,7 +75,7 @@ function ProductCard({
               <button
                 key={color}
                 className={`color-btn${selectedColor === color ? ' color-btn--active' : ''}`}
-                onClick={() => setSelectedColor(color)}
+                onClick={() => { setSelectedColor(color); setImgStage(0) }}
                 aria-label={`Color: ${color}`}
                 aria-pressed={selectedColor === color}
               >
