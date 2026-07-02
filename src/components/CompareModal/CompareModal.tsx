@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import type { Producto } from '../../data/types'
+import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './CompareModal.css'
 
 interface CompareModalProps {
@@ -101,6 +102,15 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       <span className="compare-table__wins-count">
                         {wins[idx]} victorias
                       </span>
+                      <a
+                        className="compare-table__wsp-btn"
+                        href={buildWhatsappLink(p, p.colores[0])}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Consultar por ${p.modelo} en WhatsApp`}
+                      >
+                        Consultar
+                      </a>
                     </th>
                   )
                 })}
