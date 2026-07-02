@@ -17,21 +17,27 @@ function ProductCard({
   onToggleComparar,
 }: ProductCardProps) {
   const [selectedColor, setSelectedColor] = useState(producto.colores[0])
-  const [imgError, setImgError] = useState(false)
+  const [imgStage, setImgStage] = useState(0)
 
-  const imgSrc = imgError
-    ? `/images/marcas/${producto.marca.toLowerCase()}.png`
-    : producto.imagen
+  const imgSrc = imgStage === 0
+    ? producto.imagen
+    : `/images/marcas/${producto.marca.toLowerCase()}.png`
 
   return (
     <article className={`product-card${seleccionado ? ' product-card--selected' : ''}`}>
       <div className="product-card__image-wrapper">
-        <img
-          src={imgSrc}
-          alt={`${producto.marca} ${producto.modelo}`}
-          onError={() => setImgError(true)}
-          className="product-card__image"
-        />
+        {imgStage < 2 ? (
+          <img
+            src={imgSrc}
+            alt={`${producto.marca} ${producto.modelo}`}
+            onError={() => setImgStage(s => Math.min(s + 1, 2))}
+            className="product-card__image"
+          />
+        ) : (
+          <div className="product-card__img-placeholder" aria-hidden="true">
+            {producto.marca[0]}
+          </div>
+        )}
         {!producto.stock && (
           <span className="product-card__out-of-stock">Sin stock</span>
         )}

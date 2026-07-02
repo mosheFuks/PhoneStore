@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import type { Producto } from '../../data/types'
 import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './CompareModal.css'
@@ -49,11 +49,19 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
   })
   const maxWins = Math.max(...wins)
 
-  function imgFallback(e: React.SyntheticEvent<HTMLImageElement>, marca: string) {
-    const t = e.currentTarget
-    if (!t.src.includes('/images/marcas/')) {
-      t.src = `/images/marcas/${marca.toLowerCase()}.png`
-    }
+  const [imgStages, setImgStages] = useState<Record<string, number>>(
+    () => Object.fromEntries(seleccionados.map(p => [p.id, 0]))
+  )
+
+  function handleImgError(id: string) {
+    setImgStages(prev => ({ ...prev, [id]: Math.min((prev[id] ?? 0) + 1, 2) }))
+  }
+
+  function getImgSrc(p: Producto): string {
+    const stage = imgStages[p.id] ?? 0
+    return stage === 0
+      ? p.imagen
+      : `/images/marcas/${p.marca.toLowerCase()}.png`
   }
 
   return (
@@ -91,12 +99,18 @@ function CompareModal({ seleccionados, onClose }: CompareModalProps) {
                       {esGanador && (
                         <span className="compare-table__ganador-badge">★ GANADOR</span>
                       )}
-                      <img
-                        src={p.imagen}
-                        alt={p.modelo}
-                        className="compare-table__img"
-                        onError={e => imgFallback(e, p.marca)}
-                      />
+                      {(imgStages[p.id] ?? 0) < 2 ? (
+                        <img
+                          src={getImgSrc(p)}
+                          alt={p.modelo}
+                          className="compare-table__img"
+                          onError={() => handleImgError(p.id)}
+                        />
+                      ) : (
+                        <div className="compare-table__img-placeholder" aria-hidden="true">
+                          {p.marca[0]}
+                        </div>
+                      )}
                       <span className="compare-table__brand">{p.marca}</span>
                       <span className="compare-table__model">{p.modelo}</span>
                       <span className="compare-table__wins-count">

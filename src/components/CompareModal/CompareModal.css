@@ -125,6 +125,23 @@
   background: #1e2228;
 }
 
+.compare-table__img-placeholder {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.5rem;
+  border-radius: 8px;
+  background: #1e2228;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: rgba(198, 255, 61, 0.25);
+  text-transform: uppercase;
+  user-select: none;
+}
+
 .compare-table__brand {
   display: block;
   font-size: 0.65rem;
