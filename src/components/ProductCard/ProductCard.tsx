@@ -8,8 +8,12 @@ function colorSlug(color: string): string {
 }
 
 function colorImageSrc(imagen: string, id: string, color: string): string {
-  const ext = imagen.slice(imagen.lastIndexOf('.'))
-  return `/images/productos/${id}-${colorSlug(color)}${ext}`
+  if (!color) return imagen
+  const lastSlash = imagen.lastIndexOf('/')
+  const dotIdx = imagen.lastIndexOf('.')
+  const dir = imagen.slice(0, lastSlash + 1)
+  const ext = imagen.slice(dotIdx)
+  return `${dir}${id}-${colorSlug(color)}${ext}`
 }
 
 interface ProductCardProps {
@@ -25,7 +29,7 @@ function ProductCard({
   compararDeshabilitado = false,
   onToggleComparar,
 }: ProductCardProps) {
-  const [selectedColor, setSelectedColor] = useState(producto.colores[0])
+  const [selectedColor, setSelectedColor] = useState(producto.colores[0] ?? '')
   const [imgStage, setImgStage] = useState(0)
 
 
@@ -69,7 +73,7 @@ function ProductCard({
           {producto.almacenamiento && (
             <span className="chip">{producto.almacenamiento}</span>
           )}
-          <span className="chip">{selectedColor}</span>
+          {selectedColor && <span className="chip">{selectedColor}</span>}
         </div>
 
         <p className="product-card__price">${producto.precio}</p>
