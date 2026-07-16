@@ -1,0 +1,357 @@
+/* ---- Backdrop ---- */
+.product-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(0, 0, 0, 0.82);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* ---- Modal (mobile: sheet desde abajo) ---- */
+.product-modal {
+  background: var(--color-surface);
+  width: 100%;
+  max-height: 92dvh;
+  border-radius: 14px 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .product-modal__backdrop {
+    align-items: center;
+    padding: 1.25rem;
+  }
+  .product-modal {
+    max-width: 780px;
+    border-radius: 14px;
+    max-height: 88dvh;
+  }
+}
+
+/* ---- Header ---- */
+.product-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem 1.25rem 0.875rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  flex-shrink: 0;
+  gap: 1rem;
+}
+
+.product-modal__header-text {
+  min-width: 0;
+}
+
+.product-modal__brand {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.2rem;
+}
+
+.product-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.product-modal__close {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-text);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+
+.product-modal__close:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.product-modal__close:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---- Body (scroll) ---- */
+.product-modal__scroll {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.product-modal__body {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 640px) {
+  .product-modal__body {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* ---- Columna imagen ---- */
+.product-modal__image-col {
+  flex-shrink: 0;
+  background: #1a1e24;
+}
+
+@media (max-width: 639px) {
+  .product-modal__image-col {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (min-width: 640px) {
+  .product-modal__image-col {
+    width: 260px;
+    position: sticky;
+    top: 0;
+    aspect-ratio: 3 / 4;
+  }
+}
+
+.product-modal__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1.5rem;
+  display: block;
+}
+
+.product-modal__img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 800;
+  color: rgba(198, 255, 61, 0.2);
+  text-transform: uppercase;
+  user-select: none;
+}
+
+/* ---- Columna info ---- */
+.product-modal__info-col {
+  flex: 1;
+  min-width: 0;
+  padding: 1.25rem 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* ---- Precio ---- */
+.product-modal__price {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+/* ---- Chips activos ---- */
+.product-modal__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+/* ---- Selectores de variante ---- */
+.product-modal__variants {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.product-modal__variant-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.product-modal__variant-label {
+  font-family: var(--font-body);
+  font-size: 0.58rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+}
+
+.product-modal__variant-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+/* ---- Specs ---- */
+.product-modal__specs-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding-top: 1rem;
+}
+
+.product-modal__specs-title {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.product-modal__specs-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.6rem 1.25rem;
+}
+
+.product-modal__spec-label {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  padding-top: 0.1rem;
+}
+
+.product-modal__spec-value {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.product-modal__spec-nfc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* ---- Características ---- */
+.product-modal__features-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding-top: 1rem;
+}
+
+.product-modal__features-title {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.product-modal__features-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.product-modal__features-list li {
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  padding-left: 0.9rem;
+  position: relative;
+  line-height: 1.45;
+}
+
+.product-modal__features-list li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+/* ---- Garantía ---- */
+.product-modal__garantia {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding-top: 0.75rem;
+}
+
+.product-modal__garantia strong {
+  color: var(--color-text);
+}
+
+/* ---- Botones ---- */
+.product-modal__wsp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  width: 100%;
+  border-radius: 6px;
+  background: #25D366;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.15s ease;
+}
+
+.product-modal__wsp-btn:hover {
+  opacity: 0.88;
+}
+
+.product-modal__wsp-btn:focus-visible {
+  outline: 2px solid #25D366;
+  outline-offset: 2px;
+}
+
+/* ---- Sin stock badge ---- */
+.product-modal__no-stock {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}

@@ -23,14 +23,24 @@
     "garantia": "12 meses", "caracteristicas": [],
     "imagen": "/images/productos/celulares/apple/iphone-17e-256-gb-esim-white.png",
     "variantes": [
-      { "colores": ["White", "Pink"], "precio": 720, "stock": true }
+      { "colores": ["White"], "precio": 720, "stock": true },
+      { "colores": ["Pink"], "precio": 720, "stock": true }
     ]
   },
   {
     "id": "iphone-17-pro",
     "categoria": "celular", "marca": "Apple", "modelo": "IPHONE 17 PRO",
     "garantia": "12 meses", "caracteristicas": [],
-    "imagen": "/images/productos/apple/iphone-17-pro-256-gb-esim-orange.png",
+    "specs": {
+      "pantalla": "6.3\" Super Retina XDR OLED, ProMotion 120Hz",
+      "bateria": "3600 mAh",
+      "camara": "48 MP + 48 MP + 12 MP (triple cámara)",
+      "procesador": "Apple A19 Pro",
+      "so": "iOS 18",
+      "cargaRapida": "30W MagSafe",
+      "nfc": true
+    },
+    "imagen": "/images/productos/celulares/apple/iphone-17-pro-256-gb-esim-orange.png",
     "variantes": [
       { "almacenamiento": "256GB", "colores": ["Orange"], "precio": 1285, "stock": true },
       { "almacenamiento": "256GB", "colores": ["Blue", "Silver"], "precio": 1305, "stock": true },
@@ -43,7 +53,7 @@
     "id": "iphone-17-pro-max",
     "categoria": "celular", "marca": "Apple", "modelo": "IPHONE 17 PRO MAX",
     "garantia": "12 meses", "caracteristicas": [],
-    "imagen": "/images/productos/apple/iphone-17-pro-max-256-gb-esim-orange-blue.png",
+    "imagen": "/images/productos/celulares/apple/iphone-17-pro-256-gb-esim-orange.png",
     "variantes": [
       { "almacenamiento": "256GB", "colores": ["Orange", "Blue"], "precio": 1385, "stock": true },
       { "almacenamiento": "256GB", "colores": ["Silver"], "precio": 1405, "stock": true },
@@ -56,7 +66,7 @@
     "id": "samsung-a06",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A06",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a06-4-64-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a06-black.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "64GB", "colores": ["Black"], "precio": 120, "stock": true },
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Lightblue"], "precio": 140, "stock": true }
@@ -66,7 +76,7 @@
     "id": "samsung-a07",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A07",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a07-4-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a07-black.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Black"], "precio": 145, "stock": true }
     ]
@@ -75,7 +85,7 @@
     "id": "samsung-a16",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A16",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a16-4-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a16-black.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Black", "Green"], "precio": 165, "stock": true }
     ]
@@ -84,7 +94,7 @@
     "id": "samsung-a17",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A17",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a17-4-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a17-black.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Black", "Gray"], "precio": 190, "stock": true },
       { "ram": "6GB", "almacenamiento": "128GB", "colores": ["Black", "Blue", "Gray"], "precio": 215, "stock": true },
@@ -95,7 +105,7 @@
     "id": "samsung-a17-5g",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A17 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a17-5g-8-256-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a17-black.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Black", "Blue"], "precio": 285, "stock": true }
     ]
@@ -104,7 +114,7 @@
     "id": "samsung-a26-5g",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A26 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a26-5g-8-256-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a26-black.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Black", "Green"], "precio": 295, "stock": true }
     ]
@@ -113,7 +123,7 @@
     "id": "samsung-a36-5g",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A36 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a36-5g-8-256-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a36-black.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Black", "White", "Lavander"], "precio": 350, "stock": true }
     ]
@@ -122,7 +132,7 @@
     "id": "samsung-a37-5g",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A37 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a37-5g-6-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a37-charcoal.png",
     "variantes": [
       { "ram": "6GB", "almacenamiento": "128GB", "colores": ["Charcoal"], "precio": 340, "stock": true },
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Charcoal"], "precio": 410, "stock": true }
@@ -132,9 +142,9 @@
     "id": "samsung-a56-5g",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG A56 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-a56-5g-8-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-a56-graphite.png",
     "variantes": [
-      { "ram": "8GB", "almacenamiento": "128GB", "colores": ["Graphite", "Light Gray", "Pink"], "precio": 420, "stock": true },
+      { "ram": "8GB", "almacenamiento": "128GB", "colores": ["Graphite", "Lightgray", "Pink"], "precio": 420, "stock": true },
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Graphite"], "precio": 440, "stock": true },
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["Lightgray", "Olive", "Pink", "Graphite"], "precio": 445, "stock": true }
     ]
@@ -143,7 +153,7 @@
     "id": "samsung-s25",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S25",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s25-12-256-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-navy.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["Navy"], "precio": 700, "stock": true }
     ]
@@ -152,7 +162,7 @@
     "id": "samsung-s25-fe",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S25 FE",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s25-fe-8-128-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-fe-navy.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "128GB", "colores": ["Black"], "precio": 530, "stock": true },
       { "ram": "8GB", "almacenamiento": "512GB", "colores": ["Black", "Navy"], "precio": 645, "stock": true }
@@ -162,7 +172,7 @@
     "id": "samsung-s25-ultra",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S25 ULTRA",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s25-ultra-12-512-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-ultra-grey.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "512GB", "colores": ["Grey", "Blue"], "precio": 985, "stock": true },
       { "almacenamiento": "1TB", "colores": ["White"], "precio": 1030, "stock": true }
@@ -172,7 +182,7 @@
     "id": "samsung-s26",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S26",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s26-12-512-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-black.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "512GB", "colores": ["Black", "Blue", "Violet"], "precio": 905, "stock": true }
     ]
@@ -181,7 +191,7 @@
     "id": "samsung-s26-plus",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S26 PLUS",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s26-plus-12-256-gb.png",
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-plus-black.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["White", "Violet"], "precio": 960, "stock": true },
       { "ram": "12GB", "almacenamiento": "512GB", "colores": ["Blue", "Black", "Violet"], "precio": 1065, "stock": true }
@@ -191,7 +201,16 @@
     "id": "samsung-s26-ultra",
     "categoria": "celular", "marca": "Samsung", "modelo": "SAMSUNG S26 ULTRA",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/samsung/samsung-s26-ultra-12-256-gb.png",
+    "specs": {
+      "pantalla": "6.9\" QHD+ Dynamic AMOLED 2X, 120Hz",
+      "bateria": "5000 mAh",
+      "camara": "200 MP + 50 MP + 10 MP + 12 MP (cuádruple cámara)",
+      "procesador": "Snapdragon 8 Elite",
+      "so": "Android 15, One UI 7",
+      "cargaRapida": "45W",
+      "nfc": true
+    },
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-ultra-black.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["Black", "Blue", "Violet"], "precio": 1125, "stock": true }
     ]
@@ -200,18 +219,18 @@
     "id": "motorola-e15",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA E15",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-e15-2-64-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-e15-blue.png",
     "variantes": [
-      { "ram": "2GB", "almacenamiento": "64GB", "colores": ["Azul"], "precio": 125, "stock": true }
+      { "ram": "2GB", "almacenamiento": "64GB", "colores": ["Blue"], "precio": 125, "stock": true }
     ]
   },
   {
     "id": "motorola-g05",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G05",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g05-4-64-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g05-verde.png",
     "variantes": [
-      { "ram": "4GB", "almacenamiento": "64GB", "colores": ["Verde"], "precio": 135, "stock": true },
+      { "ram": "4GB", "almacenamiento": "64GB", "colores": ["Green"], "precio": 135, "stock": true },
       { "ram": "4GB", "almacenamiento": "256GB", "colores": ["Green"], "precio": 150, "stock": true }
     ]
   },
@@ -219,7 +238,7 @@
     "id": "motorola-g06",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G06",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g06-4-128-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g06-blue.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Blue", "Green"], "precio": 140, "stock": true }
     ]
@@ -228,7 +247,7 @@
     "id": "motorola-g06-power",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G06 POWER",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g06-power-4-256-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g06-power-green.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "256GB", "colores": ["Green", "Khaki"], "precio": 150, "stock": true }
     ]
@@ -237,7 +256,7 @@
     "id": "motorola-g15",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G15",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g15-4-512-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g15-celeste.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "512GB", "colores": ["Celeste"], "precio": 195, "stock": true }
     ]
@@ -246,7 +265,7 @@
     "id": "motorola-g15-power",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G15 POWER",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g15-power-8-256-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g15-power-green.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Green"], "precio": 190, "stock": true }
     ]
@@ -255,16 +274,16 @@
     "id": "motorola-g17",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G17",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g17-4-256-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g17-celeste.png",
     "variantes": [
-      { "ram": "4GB", "almacenamiento": "256GB", "colores": ["Celeste", "Rosa"], "precio": 205, "stock": true }
+      { "ram": "4GB", "almacenamiento": "256GB", "colores": ["Rosa","Celeste"], "precio": 205, "stock": true }
     ]
   },
   {
     "id": "motorola-g35-5g",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G35 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g35-5g-4-128-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g35-5g-black.png",
     "variantes": [
       { "ram": "4GB", "almacenamiento": "128GB", "colores": ["Black", "Green"], "precio": 180, "stock": true },
       { "ram": "8GB", "almacenamiento": "128GB", "colores": ["Black"], "precio": 185, "stock": true }
@@ -274,7 +293,7 @@
     "id": "motorola-g56-5g",
     "categoria": "celular", "marca": "Motorola", "modelo": "MOTOROLA G56 5G",
     "garantia": "3 meses", "caracteristicas": [],
-    "imagen": "/images/productos/motorola/motorola-g56-5g-8-256-gb.png",
+    "imagen": "/images/productos/celulares/motorola/motorola-g56-5g-gris.png",
     "variantes": [
       { "ram": "8GB", "almacenamiento": "256GB", "colores": ["Gris"], "precio": 260, "stock": true },
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["Verde"], "precio": 260, "stock": true }
@@ -671,6 +690,15 @@
     "id": "xiaomi-poco-f8-ultra-5g",
     "categoria": "celular", "marca": "Xiaomi", "modelo": "XIAOMI POCO F8 ULTRA 5G",
     "garantia": "3 meses", "caracteristicas": [],
+    "specs": {
+      "pantalla": "6.67\" AMOLED, 165Hz",
+      "bateria": "5000 mAh",
+      "camara": "50 MP + 50 MP + 50 MP (triple cámara)",
+      "procesador": "Snapdragon 8 Elite",
+      "so": "Android 15, HyperOS 2",
+      "cargaRapida": "120W",
+      "nfc": true
+    },
     "imagen": "/images/productos/xiaomi/xiaomi-poco-f8-ultra-5g-12-256-gb.png",
     "variantes": [
       { "ram": "12GB", "almacenamiento": "256GB", "colores": ["Black", "Blue"], "precio": 800, "stock": true },

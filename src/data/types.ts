@@ -8,6 +8,16 @@ export interface Variante {
   stock: boolean
 }
 
+export interface Specs {
+  pantalla?: string
+  bateria?: string
+  camara?: string
+  procesador?: string
+  so?: string
+  cargaRapida?: string
+  nfc?: boolean
+}
+
 export interface Producto {
   id: string
   categoria: Categoria
@@ -16,6 +26,7 @@ export interface Producto {
   garantia?: string
   caracteristicas: string[]
   imagen?: string
+  specs?: Specs
   variantes: Variante[]
 }
 
