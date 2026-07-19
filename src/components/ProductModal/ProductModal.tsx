@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-import type { Producto, Variante } from '../../data/types'
+import { Fragment, useEffect, useState } from 'react'
+import type { Producto, Specs, Variante } from '../../data/types'
 import { colorImageSrc } from '../../utils/imageUtils'
 import { buildWhatsappLink } from '../../utils/whatsappMessage'
 import './ProductModal.css'
@@ -9,13 +9,27 @@ interface ProductModalProps {
   onClose: () => void
 }
 
-const SPEC_LABELS: Record<string, string> = {
-  pantalla: 'Pantalla',
-  bateria: 'Batería',
-  camara: 'Cámara',
-  procesador: 'Procesador',
-  so: 'Sistema op.',
-  cargaRapida: 'Carga rápida',
+const STRING_SPECS: [keyof Specs, string][] = [
+  ['pantalla',        'Pantalla'],
+  ['resolucion',      'Resolución'],
+  ['procesador',      'Procesador'],
+  ['ram',             'RAM'],
+  ['almacenamiento',  'Almacenamiento'],
+  ['camaraTrasera',   'Cámara trasera'],
+  ['camaraFrontal',   'Cámara frontal'],
+  ['bateria',         'Batería'],
+  ['cargaRapida',     'Carga rápida'],
+  ['cargaInalambrica','Carga inalámbrica'],
+  ['so',              'Sistema op.'],
+  ['usb',             'USB'],
+  ['proteccion',      'Protección'],
+]
+
+function hasAnySpec(specs: Specs): boolean {
+  if (STRING_SPECS.some(([k]) => Boolean((specs as Record<string, unknown>)[k]))) return true
+  if (specs.nfc != null) return true
+  if (specs.conectividad && specs.conectividad.length > 0) return true
+  return false
 }
 
 function ProductModal({ producto, onClose }: ProductModalProps) {
@@ -89,6 +103,7 @@ function ProductModal({ producto, onClose }: ProductModalProps) {
       : `/images/marcas/${producto.marca.toLowerCase()}.png`
 
   const { specs } = producto
+  const showSpecs = specs != null && hasAnySpec(specs)
 
   return (
     <div className="product-modal__backdrop" onClick={onClose}>
@@ -211,20 +226,24 @@ function ProductModal({ producto, onClose }: ProductModalProps) {
               </a>
 
               {/* Specs técnicas */}
-              {specs && (
+              {showSpecs && specs && (
                 <div className="product-modal__specs-section">
                   <p className="product-modal__specs-title">Especificaciones</p>
                   <div className="product-modal__specs-grid">
-                    {(Object.entries(SPEC_LABELS) as [keyof typeof SPEC_LABELS, string][]).map(([key, label]) => {
-                      const val = specs[key as keyof typeof specs]
-                      if (val === undefined || val === null || val === '') return null
+
+                    {STRING_SPECS.map(([key, label]) => {
+                      const val = (specs as Record<string, unknown>)[key as string]
+                      if (!val || typeof val !== 'string') return null
                       return (
-                        <><span key={`${key}-l`} className="product-modal__spec-label">{label}</span>
-                        <span key={`${key}-v`} className="product-modal__spec-value">{String(val)}</span></>
+                        <Fragment key={key}>
+                          <span className="product-modal__spec-label">{label}</span>
+                          <span className="product-modal__spec-value">{val}</span>
+                        </Fragment>
                       )
                     })}
-                    {specs.nfc !== undefined && (
-                      <>
+
+                    {specs.nfc != null && (
+                      <Fragment key="nfc">
                         <span className="product-modal__spec-label">NFC</span>
                         <span className="product-modal__spec-value">
                           {specs.nfc
@@ -232,8 +251,16 @@ function ProductModal({ producto, onClose }: ProductModalProps) {
                             : <span style={{ color: 'var(--color-text-secondary)' }}>No incluye</span>
                           }
                         </span>
-                      </>
+                      </Fragment>
                     )}
+
+                    {specs.conectividad && specs.conectividad.length > 0 && (
+                      <Fragment key="conectividad">
+                        <span className="product-modal__spec-label">Conectividad</span>
+                        <span className="product-modal__spec-value">{specs.conectividad.join(', ')}</span>
+                      </Fragment>
+                    )}
+
                   </div>
                 </div>
               )}

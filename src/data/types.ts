@@ -10,12 +10,20 @@ export interface Variante {
 
 export interface Specs {
   pantalla?: string
-  bateria?: string
-  camara?: string
+  resolucion?: string
   procesador?: string
-  so?: string
+  ram?: string
+  almacenamiento?: string
+  camaraTrasera?: string
+  camaraFrontal?: string
+  bateria?: string
   cargaRapida?: string
+  cargaInalambrica?: string
+  so?: string
   nfc?: boolean
+  usb?: string
+  proteccion?: string
+  conectividad?: string[]
 }
 
 export interface Producto {
