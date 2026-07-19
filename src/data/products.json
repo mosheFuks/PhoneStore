@@ -17,21 +17,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.1\" Super Retina XDR OLED",
+      "resolucion": "2556 × 1179 (460 ppi)",
+      "procesador": "Apple A18",
+      "camaraTrasera": "48 MP Fusion + 12 MP Ultra Wide",
+      "camaraFrontal": "12 MP TrueDepth",
+      "bateria": "3561 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 18",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.3",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
     }
   },
   {
@@ -52,21 +57,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.3\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2622 × 1206 (460 ppi)",
+      "procesador": "Apple A19",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide",
+      "camaraFrontal": "18 MP TrueDepth",
+      "bateria": "3900 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
     }
   },
   {
@@ -94,21 +104,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.1\" Super Retina XDR OLED",
+      "resolucion": "2532 × 1170 (460 ppi)",
+      "procesador": "Apple A19",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "48 MP Fusion",
+      "camaraFrontal": "12 MP TrueDepth",
+      "bateria": "4005 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "Qi",
+      "so": "iOS 26",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.3",
+        "eSIM",
+        "Face ID"
+      ]
     }
   },
   {
@@ -119,21 +134,26 @@
     "garantia": "12 meses",
     "caracteristicas": [],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.3\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2622 × 1206 (460 ppi)",
+      "procesador": "Apple A19 Pro",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide + 48 MP Telephoto",
+      "camaraFrontal": "24 MP TrueDepth",
+      "bateria": "4300 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C Thunderbolt",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
     },
     "imagen": "/images/productos/celulares/apple/iphone-17-pro-256-gb-esim-orange.png",
     "variantes": [
@@ -233,21 +253,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.9\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2868 × 1320 (460 ppi)",
+      "procesador": "Apple A19 Pro",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide + 48 MP Telephoto",
+      "camaraFrontal": "24 MP TrueDepth",
+      "bateria": "5000 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C Thunderbolt",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
     }
   },
   {
@@ -279,21 +304,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.7\" PLS LCD 60Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G85",
+      "ram": "4 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 14 (One UI 6.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -316,21 +347,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.7\" PLS LCD 90Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G99",
+      "ram": "4 GB / 6 GB",
+      "almacenamiento": "128GB",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -354,21 +391,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "4 GB / 6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 14",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -413,21 +456,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -451,21 +500,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -489,21 +544,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1380",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 6",
+        "Dual SIM"
+      ]
     }
   },
   {
@@ -528,21 +588,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 6 Gen 3",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
     }
   },
   {
@@ -574,21 +639,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1480",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
     }
   },
   {
@@ -634,21 +704,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1580",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 12 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
     }
   },
   {
@@ -671,21 +746,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.2\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 8 Elite",
+      "ram": "12 GB",
+      "almacenamiento": "128GB / 256GB / 512GB",
+      "camaraTrasera": "50 MP + 12 MP + 10 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
     }
   },
   {
@@ -718,21 +799,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 2400e",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 12 MP + 8 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4700 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -764,21 +850,28 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.9\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB / 1TB",
+      "camaraTrasera": "200 MP + 50 MP + 50 MP + 10 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM",
+        "S Pen"
+      ]
     }
   },
   {
@@ -803,21 +896,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.3\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 50 MP + 12 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4300 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
     }
   },
   {
@@ -852,21 +951,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 50 MP + 12 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4900 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
     }
   },
   {
@@ -877,21 +982,28 @@
     "garantia": "3 meses",
     "caracteristicas": [],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.9\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB / 1TB",
+      "camaraTrasera": "200 MP + 50 MP + 50 MP + 50 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "60W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM",
+        "S Pen"
+      ]
     },
     "imagen": "/images/productos/celulares/samsung/samsung-s26-ultra-black.png",
     "variantes": [
@@ -928,21 +1040,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.67\" IPS LCD 90Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "camaraTrasera": "32 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 14 Go Edition",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -974,21 +1090,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" IPS LCD 90Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1012,21 +1132,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G91",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1050,21 +1174,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G91",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1087,21 +1215,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G99 Ultimate",
+      "camaraTrasera": "50 MP + 5 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1124,21 +1256,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G99 Ultimate",
+      "camaraTrasera": "50 MP + 5 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1162,21 +1298,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 6400",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.4",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1209,21 +1351,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "Unisoc T760",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 14",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP52",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1255,21 +1403,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7060",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1293,21 +1447,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP Sony LYT-700C + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.4",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1331,21 +1491,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" pOLED Super HD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 6300",
+      "camaraTrasera": "50 MP Sony LYTIA 600 + 8 MP Ultra Wide/Macro",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W TurboPower",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP64 + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1368,21 +1533,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1406,21 +1575,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" pOLED Super HD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 6400",
+      "camaraTrasera": "108 MP + 8 MP Ultra Wide/Macro + Flicker Sensor",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W TurboPower",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP64 + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1453,21 +1627,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1501,21 +1679,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "6720 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1540,21 +1722,25 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED 144Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "Snapdragon 7s Gen 2",
+      "camaraTrasera": "50 MP Sony LYT-700C + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5500 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1577,21 +1763,24 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-700C + 50 MP Ultra Wide + 10 MP Telefoto",
+      "camaraFrontal": "50 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1627,21 +1816,24 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED Curva 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7400",
+      "camaraTrasera": "50 MP Sony LYT-700C + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1677,21 +1869,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.67\" pOLED Curva 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 8350 Extreme",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP Sony LYT-700C + 50 MP Ultra Wide + 10 MP Telefoto 3x",
+      "camaraFrontal": "50 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "90W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1715,21 +1912,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" pOLED Super HD (1.5K) 120Hz",
+      "resolucion": "2712 × 1220",
+      "procesador": "Snapdragon 7 Gen 4",
+      "ram": "12 GB",
+      "almacenamiento": "512GB",
+      "camaraTrasera": "50 MP + 50 MP Ultra Wide + 10 MP Telefoto",
+      "camaraFrontal": "50 MP",
+      "bateria": "4800 mAh",
+      "cargaRapida": "68W TurboPower",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1753,21 +1955,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.7\" pOLED Curva 144Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "Snapdragon 7 Gen 4",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "50 MP + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5500 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
     }
   },
   {
@@ -1790,21 +1997,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.9\" LTPO AMOLED plegable 120Hz",
+      "resolucion": "2640 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 7300X",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "4200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "15W",
+      "so": "Android 14",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IPX8",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM",
+        "Pantalla externa de 3.6\""
+      ]
     }
   },
   {
@@ -1814,7 +2027,7 @@
     "modelo": "INFINIX SMART 10",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/productos/infinix/infinix-smart-10-3-64-gb.png",
+    "imagen": "images/productos/celulares/infinix/infinix-smart-10-gold.png",
     "variantes": [
       {
         "ram": "3GB",
@@ -1839,21 +2052,28 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "UNISOC T7250",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP64",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.2",
+        "Dual SIM",
+        "MicroSD hasta 2TB",
+        "Jack 3.5 mm",
+        "Radio FM",
+        "Infrarrojo"
+      ]
     }
   },
   {
@@ -1863,7 +2083,7 @@
     "modelo": "INFINIX SMART 20",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/productos/infinix/infinix-smart-20-4-128-gb.png",
+    "imagen": "/images/productos/celulares/infinix/infinix-smart-20-black.png",
     "variantes": [
       {
         "ram": "4GB",
@@ -1878,21 +2098,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.78\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Ultimate",
+      "ram": "4 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (XOS 16)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP64",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.2",
+        "Dual SIM",
+        "MicroSD"
+      ]
     }
   },
   {
@@ -1902,7 +2128,7 @@
     "modelo": "INFINIX HOT 60i",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/productos/infinix/infinix-hot-60i-8-256-gb.png",
+    "imagen": "/images/productos/celulares/infinix/infinix-hot-60i-black.png",
     "variantes": [
       {
         "ram": "8GB",
@@ -1917,21 +2143,30 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "6.75\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Dimensity 6400",
+      "ram": "4 GB",
+      "almacenamiento": "128GB",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "No especificada",
+      "conectividad": [
+        "5G",
+        "WiFi ac",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "MicroSD hasta 2TB",
+        "Jack 3.5 mm",
+        "Radio FM",
+        "Infrarrojo"
+      ]
     }
   },
   {
@@ -1941,7 +2176,7 @@
     "modelo": "INFINIX HOT 60 PRO",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/productos/infinix/infinix-hot-60-pro-8-256-gb.png",
+    "imagen": "/images/productos/celulares/infinix/infinix-hot-60-pro-silver.png",
     "variantes": [
       {
         "ram": "8GB",
@@ -1954,21 +2189,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
+      "pantalla": "6.78\" AMOLED 144Hz",
+      "resolucion": "2436 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G200",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5160 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
       "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "usb": "USB-C",
+      "proteccion": "IP65",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "NFC"
+      ]
     }
   },
   {
@@ -3356,21 +3597,28 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "8.7\" TFT LCD 90Hz",
+      "resolucion": "1340 × 800 (WXGA+)",
+      "procesador": "Octa-Core 2.2 GHz + 2.0 GHz",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "5 MP",
+      "bateria": "5100 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G LTE",
+        "WiFi ac",
+        "Bluetooth 5.3",
+        "GPS",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB"
+      ]
     }
   },
   {
@@ -3393,21 +3641,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "8.7\" TFT LCD 90Hz",
+      "resolucion": "1340 × 800 (WXGA+)",
+      "procesador": "Octa-Core 2.2 GHz + 2.0 GHz",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "5 MP",
+      "bateria": "5100 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "WiFi ac",
+        "Bluetooth 5.3",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB"
+      ]
     }
   },
   {
@@ -3431,21 +3684,27 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "10.9\" TFT LCD 90Hz",
+      "resolucion": "2304 × 1440 (WUXGA+)",
+      "procesador": "MediaTek Dimensity 7300",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "8000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.3",
+        "GPS",
+        "MicroSD hasta 2 TB"
+      ]
     }
   },
   {
@@ -3470,21 +3729,26 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "10.9\" TFT LCD 90Hz",
+      "resolucion": "2304 × 1440 (WUXGA+)",
+      "procesador": "Exynos 1380",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "13 MP",
+      "camaraFrontal": "12 MP Ultra Wide",
+      "bateria": "8000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Cuerpo de aluminio",
+      "conectividad": [
+        "WiFi 6",
+        "Bluetooth 5.3",
+        "MicroSD hasta 2 TB",
+        "S Pen incluido"
+      ]
     }
   },
   {
@@ -3494,7 +3758,7 @@
     "modelo": "Redmi Pad SE",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/tablets/xiaomi/redmi-pad-se-purple.png",
+    "imagen": "/images/productos/tablets/xiaomi/xiaomi-redmi-pad-se-purple.png",
     "variantes": [
       {
         "ram": "8GB",
@@ -3507,21 +3771,28 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "11\" IPS LCD 90Hz",
+      "resolucion": "1920 × 1200 (FHD+, 207 ppi)",
+      "procesador": "Qualcomm Snapdragon 680 (6 nm)",
+      "ram": "4 GB / 6 GB / 8 GB LPDDR4X",
+      "almacenamiento": "128GB eMMC 5.1",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "8000 mAh",
+      "cargaRapida": "10W",
+      "cargaInalambrica": "No",
+      "so": "Android 13 (MIUI Pad 14, actualizable a HyperOS)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Cuerpo unibody de aluminio",
+      "conectividad": [
+        "WiFi 5",
+        "Bluetooth 5.0",
+        "Jack 3.5 mm",
+        "MicroSD hasta 1 TB",
+        "Dolby Atmos",
+        "4 Altavoces"
+      ]
     }
   },
   {
@@ -3531,7 +3802,7 @@
     "modelo": "Redmi Pad 2",
     "garantia": "3 meses",
     "caracteristicas": [],
-    "imagen": "/images/tablets/xiaomi/redmi-pad-2-gray.png",
+    "imagen": "/images/productos/tablets/xiaomi/xiaomi-redmi-pad-2-gray.png",
     "variantes": [
       {
         "ram": "8GB",
@@ -3544,21 +3815,28 @@
       }
     ],
     "specs": {
-      "pantalla": "",
-      "resolucion": "",
-      "procesador": "",
-      "ram": "",
-      "almacenamiento": "",
-      "camaraTrasera": "",
-      "camaraFrontal": "",
-      "bateria": "",
-      "cargaRapida": "",
-      "cargaInalambrica": "",
-      "so": "",
-      "nfc": true,
-      "usb": "",
-      "proteccion": "",
-      "conectividad": []
+      "pantalla": "11\" IPS LCD 90Hz",
+      "resolucion": "2560 × 1600 (2.5K, 274 ppi)",
+      "procesador": "MediaTek Helio G100 Ultra",
+      "ram": "4 GB / 6 GB / 8 GB LPDDR4X",
+      "almacenamiento": "128GB / 256GB UFS 2.2",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "9000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (HyperOS 2)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Cuerpo unibody de aluminio",
+      "conectividad": [
+        "WiFi 5",
+        "Bluetooth 5.3",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB",
+        "Dolby Atmos",
+        "4 Altavoces"
+      ]
     }
   }
 ]
