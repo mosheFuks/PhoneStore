@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "iphone-16-128",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPHONE 16 128GB SIM/ESIM",
+    "garantia": "12 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/apple/iphone-16-128-ultramarine.png",
+    "variantes": [
+      {
+        "colores": [
+          "Ultramarine"
+        ],
+        "precio": 850,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.1\" Super Retina XDR OLED",
+      "resolucion": "2556 × 1179 (460 ppi)",
+      "procesador": "Apple A18",
+      "camaraTrasera": "48 MP Fusion + 12 MP Ultra Wide",
+      "camaraFrontal": "12 MP TrueDepth",
+      "bateria": "3561 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 18",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.3",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
+    }
+  },
+  {
+    "id": "iphone-17-256",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPHONE 17 256GB ESIM",
+    "garantia": "12 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/apple/iphone-17-256-gb-esim-lavander.png",
+    "variantes": [
+      {
+        "colores": [
+          "Lavander"
+        ],
+        "precio": 1005,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.3\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2622 × 1206 (460 ppi)",
+      "procesador": "Apple A19",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide",
+      "camaraFrontal": "18 MP TrueDepth",
+      "bateria": "3900 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
+    }
+  },
+  {
+    "id": "iphone-17e-256",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPHONE 17e 256GB ESIM",
+    "garantia": "12 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/apple/iphone-17e-256-gb-esim-white.png",
+    "variantes": [
+      {
+        "colores": [
+          "White"
+        ],
+        "precio": 720,
+        "stock": true
+      },
+      {
+        "colores": [
+          "Pink"
+        ],
+        "precio": 720,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.1\" Super Retina XDR OLED",
+      "resolucion": "2532 × 1170 (460 ppi)",
+      "procesador": "Apple A19",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "48 MP Fusion",
+      "camaraFrontal": "12 MP TrueDepth",
+      "bateria": "4005 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "Qi",
+      "so": "iOS 26",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "Ceramic Shield",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.3",
+        "eSIM",
+        "Face ID"
+      ]
+    }
+  },
+  {
+    "id": "iphone-17-pro",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPHONE 17 PRO",
+    "garantia": "12 meses",
+    "caracteristicas": [],
+    "specs": {
+      "pantalla": "6.3\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2622 × 1206 (460 ppi)",
+      "procesador": "Apple A19 Pro",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide + 48 MP Telephoto",
+      "camaraFrontal": "24 MP TrueDepth",
+      "bateria": "4300 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
+      "nfc": true,
+      "usb": "USB-C Thunderbolt",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
+    },
+    "imagen": "/images/productos/celulares/apple/iphone-17-pro-256-gb-esim-orange.png",
+    "variantes": [
+      {
+        "almacenamiento": "256GB",
+        "colores": [
+          "Orange"
+        ],
+        "precio": 1285,
+        "stock": true
+      },
+      {
+        "almacenamiento": "256GB",
+        "colores": [
+          "Blue",
+          "Silver"
+        ],
+        "precio": 1305,
+        "stock": true
+      },
+      {
+        "almacenamiento": "512GB",
+        "colores": [
+          "Orange"
+        ],
+        "precio": 1505,
+        "stock": true
+      },
+      {
+        "almacenamiento": "512GB",
+        "colores": [
+          "Blue",
+          "Silver"
+        ],
+        "precio": 1515,
+        "stock": true
+      },
+      {
+        "almacenamiento": "1TB",
+        "colores": [
+          "Orange"
+        ],
+        "precio": 1705,
+        "stock": true
+      }
+    ]
+  },
+  {
+    "id": "iphone-17-pro-max",
+    "categoria": "celular",
+    "marca": "Apple",
+    "modelo": "IPHONE 17 PRO MAX",
+    "garantia": "12 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/apple/iphone-17-pro-256-gb-esim-orange.png",
+    "variantes": [
+      {
+        "almacenamiento": "256GB",
+        "colores": [
+          "Orange",
+          "Blue"
+        ],
+        "precio": 1385,
+        "stock": true
+      },
+      {
+        "almacenamiento": "256GB",
+        "colores": [
+          "Silver"
+        ],
+        "precio": 1405,
+        "stock": true
+      },
+      {
+        "almacenamiento": "512GB",
+        "colores": [
+          "Orange"
+        ],
+        "precio": 1625,
+        "stock": true
+      },
+      {
+        "almacenamiento": "1TB",
+        "colores": [
+          "Orange"
+        ],
+        "precio": 1865,
+        "stock": true
+      },
+      {
+        "almacenamiento": "1TB",
+        "colores": [
+          "Blue"
+        ],
+        "precio": 1885,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.9\" Super Retina XDR OLED ProMotion 120Hz",
+      "resolucion": "2868 × 1320 (460 ppi)",
+      "procesador": "Apple A19 Pro",
+      "camaraTrasera": "48 MP Fusion + 48 MP Ultra Wide + 48 MP Telephoto",
+      "camaraFrontal": "24 MP TrueDepth",
+      "bateria": "5000 mAh",
+      "cargaRapida": "35W",
+      "cargaInalambrica": "MagSafe 25W / Qi2",
+      "so": "iOS 26",
+      "nfc": true,
+      "usb": "USB-C Thunderbolt",
+      "proteccion": "Ceramic Shield 2",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "Ultra Wideband",
+        "eSIM",
+        "Face ID"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a06",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A06",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a06-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Black"
+        ],
+        "precio": 120,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Lightblue"
+        ],
+        "precio": 140,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" PLS LCD 60Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G85",
+      "ram": "4 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 14 (One UI 6.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a07",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A07",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a07-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black"
+        ],
+        "precio": 145,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" PLS LCD 90Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G99",
+      "ram": "4 GB / 6 GB",
+      "almacenamiento": "128GB",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a16",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A16",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a16-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 165,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "4 GB / 6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 14",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a17",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A17",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a17-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Gray"
+        ],
+        "precio": 190,
+        "stock": true
+      },
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Gray"
+        ],
+        "precio": 215,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Blue",
+          "Gray"
+        ],
+        "precio": 250,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a17-5g",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A17 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a17-black.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue"
+        ],
+        "precio": 285,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 90Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1330",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 5 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a26-5g",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A26 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a26-black.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 295,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1380",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 2 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 6",
+        "Dual SIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a36-5g",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A36 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a36-black.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "White",
+          "Lavander"
+        ],
+        "precio": 350,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 6 Gen 3",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a37-5g",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A37 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a37-charcoal.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Charcoal"
+        ],
+        "precio": 340,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Charcoal"
+        ],
+        "precio": 410,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1480",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-a56-5g",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG A56 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-a56-graphite.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Graphite",
+          "Lightgray",
+          "Pink"
+        ],
+        "precio": 420,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Graphite"
+        ],
+        "precio": 440,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Lightgray",
+          "Olive",
+          "Pink",
+          "Graphite"
+        ],
+        "precio": 445,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Super AMOLED 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 1580",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 12 MP + 5 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (One UI 7)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP67",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s25",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S25",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-navy.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Navy"
+        ],
+        "precio": 700,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.2\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 8 Elite",
+      "ram": "12 GB",
+      "almacenamiento": "128GB / 256GB / 512GB",
+      "camaraTrasera": "50 MP + 12 MP + 10 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s25-fe",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S25 FE",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-fe-navy.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black"
+        ],
+        "precio": 530,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Navy"
+        ],
+        "precio": 645,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Exynos 2400e",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 12 MP + 8 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4700 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s25-ultra",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S25 ULTRA",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-s25-ultra-grey.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Grey",
+          "Blue"
+        ],
+        "precio": 985,
+        "stock": true
+      },
+      {
+        "almacenamiento": "1TB",
+        "colores": [
+          "White"
+        ],
+        "precio": 1030,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.9\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB / 1TB",
+      "camaraTrasera": "200 MP + 50 MP + 50 MP + 10 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM",
+        "S Pen"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s26",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S26",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-black.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Violet"
+        ],
+        "precio": 905,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.3\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "2340 × 1080 (FHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 50 MP + 12 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4300 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s26-plus",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S26 PLUS",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-plus-black.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "White",
+          "Violet"
+        ],
+        "precio": 960,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Blue",
+          "Black",
+          "Violet"
+        ],
+        "precio": 1065,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 50 MP + 12 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "4900 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "samsung-s26-ultra",
+    "categoria": "celular",
+    "marca": "Samsung",
+    "modelo": "SAMSUNG S26 ULTRA",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "specs": {
+      "pantalla": "6.9\" Dynamic AMOLED 2X 120Hz",
+      "resolucion": "3120 × 1440 (QHD+)",
+      "procesador": "Snapdragon 8 Elite Gen 5",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB / 1TB",
+      "camaraTrasera": "200 MP + 50 MP + 50 MP + 50 MP",
+      "camaraFrontal": "12 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "60W",
+      "cargaInalambrica": "25W",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": true,
+      "usb": "USB-C 3.2",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "UWB",
+        "eSIM",
+        "S Pen"
+      ]
+    },
+    "imagen": "/images/productos/celulares/samsung/samsung-s26-ultra-black.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Violet"
+        ],
+        "precio": 1125,
+        "stock": true
+      }
+    ]
+  },
+  {
+    "id": "motorola-e15",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA E15",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-e15-blue.png",
+    "variantes": [
+      {
+        "ram": "2GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Blue"
+        ],
+        "precio": 125,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" IPS LCD 90Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "camaraTrasera": "32 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 14 Go Edition",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g05",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G05",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g05-verde.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 135,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 150,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" IPS LCD 90Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g06",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G06",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g06-blue.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Blue",
+          "Green"
+        ],
+        "precio": 140,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G91",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g06-power",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G06 POWER",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g06-power-green.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green",
+          "Khaki"
+        ],
+        "precio": 150,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1604 × 720 (HD+)",
+      "procesador": "MediaTek Helio G91",
+      "camaraTrasera": "50 MP + 2 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g15",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G15",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g15-celeste.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Celeste"
+        ],
+        "precio": 195,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G99 Ultimate",
+      "camaraTrasera": "50 MP + 5 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g15-power",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G15 POWER",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g15-power-green.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 190,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G99 Ultimate",
+      "camaraTrasera": "50 MP + 5 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP54",
+      "conectividad": [
+        "4G",
+        "Bluetooth 5.4",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g17",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G17",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g17-celeste.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Rosa",
+          "Celeste"
+        ],
+        "precio": 205,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 6400",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.4",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g35-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G35 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g35-5g-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 180,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black"
+        ],
+        "precio": 185,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "Unisoc T760",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP + 8 MP",
+      "camaraFrontal": "16 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 14",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP52",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 5",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g56-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G56 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/motorola/motorola-g56-5g-gris.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Gris"
+        ],
+        "precio": 260,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Verde"
+        ],
+        "precio": 260,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7060",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.3",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g57-power-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G57 POWER 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g57-power-5g-12-256-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Cyan",
+          "Green"
+        ],
+        "precio": 280,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP Sony LYT-700C + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "Bluetooth 5.4",
+        "WiFi 6",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g67",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G67",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g67-4-256-gb.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Gris",
+          "Lima"
+        ],
+        "precio": 275,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" pOLED Super HD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 6300",
+      "camaraTrasera": "50 MP Sony LYTIA 600 + 8 MP Ultra Wide/Macro",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W TurboPower",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP64 + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g67-power-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G67 POWER 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g67-power-5g-8-128-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Parachute"
+        ],
+        "precio": 235,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.72\" IPS LCD 120Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "16 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g77",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G77",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g77-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Cafe",
+          "Esmeralda"
+        ],
+        "precio": 295,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" pOLED Super HD 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 6400",
+      "camaraTrasera": "108 MP + 8 MP Ultra Wide/Macro + Flicker Sensor",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "33W TurboPower",
+      "cargaInalambrica": "No",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP64 + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g86-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G86 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g86-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Azul"
+        ],
+        "precio": 275,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Cereza",
+          "Verde"
+        ],
+        "precio": 295,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g86-power-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G86 POWER 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g86-power-5g-8-128-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Golden"
+        ],
+        "precio": 255,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Blue",
+          "Green",
+          "Pink"
+        ],
+        "precio": 300,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-600 + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "6720 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-g96-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA G96 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-g96-5g-8-128-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Ashleigh Blue",
+          "Dresden Blue",
+          "Greener"
+        ],
+        "precio": 265,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED 144Hz",
+      "resolucion": "2400 × 1080 (FHD+)",
+      "procesador": "Snapdragon 7s Gen 2",
+      "camaraTrasera": "50 MP Sony LYT-700C + 8 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5500 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-edge-60-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA EDGE 60 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-edge-60-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Blue"
+        ],
+        "precio": 385,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7300",
+      "camaraTrasera": "50 MP Sony LYT-700C + 50 MP Ultra Wide + 10 MP Telefoto",
+      "camaraFrontal": "50 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-edge-60-fusion-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA EDGE 60 FUSION 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-edge-60-fusion-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Blue",
+          "Grey"
+        ],
+        "precio": 295,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Amazonite",
+          "Blue",
+          "Slipstream",
+          "Zephyr"
+        ],
+        "precio": 350,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED Curva 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 7400",
+      "camaraTrasera": "50 MP Sony LYT-700C + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "No",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-edge-60-pro-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA EDGE 60 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-edge-60-pro-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Shadow",
+          "Sparkling Grape",
+          "Walnut"
+        ],
+        "precio": 375,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Cobalto",
+          "Gris",
+          "Purple"
+        ],
+        "precio": 520,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" pOLED Curva 120Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "MediaTek Dimensity 8350 Extreme",
+      "ram": "12 GB / 16 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP Sony LYT-700C + 50 MP Ultra Wide + 10 MP Telefoto 3x",
+      "camaraFrontal": "50 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "90W",
+      "cargaInalambrica": "15W",
+      "so": "Android 15",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-edge-70-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA EDGE 70 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-edge-70-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green",
+          "Lily Pad"
+        ],
+        "precio": 475,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" pOLED Super HD (1.5K) 120Hz",
+      "resolucion": "2712 × 1220",
+      "procesador": "Snapdragon 7 Gen 4",
+      "ram": "12 GB",
+      "almacenamiento": "512GB",
+      "camaraTrasera": "50 MP + 50 MP Ultra Wide + 10 MP Telefoto",
+      "camaraFrontal": "50 MP",
+      "bateria": "4800 mAh",
+      "cargaRapida": "68W TurboPower",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68/IP69 + MIL-STD-810H + Gorilla Glass 7i",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-edge-70-fusion-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA EDGE 70 FUSION 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-edge-70-fusion-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Azul",
+          "Sihouette"
+        ],
+        "precio": 450,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.7\" pOLED Curva 144Hz",
+      "resolucion": "2712 × 1220 (1.5K)",
+      "procesador": "Snapdragon 7 Gen 4",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB",
+      "camaraTrasera": "50 MP + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "5500 mAh",
+      "cargaRapida": "68W",
+      "cargaInalambrica": "15W",
+      "so": "Android 16",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP68",
+      "conectividad": [
+        "5G",
+        "WiFi 7",
+        "Bluetooth 5.4",
+        "eSIM"
+      ]
+    }
+  },
+  {
+    "id": "motorola-razr-50-5g",
+    "categoria": "celular",
+    "marca": "Motorola",
+    "modelo": "MOTOROLA RAZR 50 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/motorola/motorola-razr-50-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Naranja"
+        ],
+        "precio": 630,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.9\" LTPO AMOLED plegable 120Hz",
+      "resolucion": "2640 × 1080 (FHD+)",
+      "procesador": "MediaTek Dimensity 7300X",
+      "ram": "8 GB / 12 GB",
+      "almacenamiento": "256GB / 512GB",
+      "camaraTrasera": "50 MP + 13 MP Ultra Wide",
+      "camaraFrontal": "32 MP",
+      "bateria": "4200 mAh",
+      "cargaRapida": "30W",
+      "cargaInalambrica": "15W",
+      "so": "Android 14",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IPX8",
+      "conectividad": [
+        "5G",
+        "WiFi 6E",
+        "Bluetooth 5.4",
+        "eSIM",
+        "Pantalla externa de 3.6\""
+      ]
+    }
+  },
+  {
+    "id": "infinix-smart-10",
+    "categoria": "celular",
+    "marca": "Infinix",
+    "modelo": "INFINIX SMART 10",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "images/productos/celulares/infinix/infinix-smart-10-gold.png",
+    "variantes": [
+      {
+        "ram": "3GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Gold",
+          "Silver"
+        ],
+        "precio": 120,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Silver"
+        ],
+        "precio": 140,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.67\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "UNISOC T7250",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "8 MP",
+      "bateria": "5000 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP64",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.2",
+        "Dual SIM",
+        "MicroSD hasta 2TB",
+        "Jack 3.5 mm",
+        "Radio FM",
+        "Infrarrojo"
+      ]
+    }
+  },
+  {
+    "id": "infinix-smart-20",
+    "categoria": "celular",
+    "marca": "Infinix",
+    "modelo": "INFINIX SMART 20",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/infinix/infinix-smart-20-black.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Titanium"
+        ],
+        "precio": 190,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.78\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Helio G81 Ultimate",
+      "ram": "4 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "8 MP",
+      "bateria": "5200 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (XOS 16)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "IP64",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.2",
+        "Dual SIM",
+        "MicroSD"
+      ]
+    }
+  },
+  {
+    "id": "infinix-hot-60i",
+    "categoria": "celular",
+    "marca": "Infinix",
+    "modelo": "INFINIX HOT 60i",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/infinix/infinix-hot-60i-black.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Silver"
+        ],
+        "precio": 195,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.75\" IPS LCD 120Hz",
+      "resolucion": "1600 × 720 (HD+)",
+      "procesador": "MediaTek Dimensity 6400",
+      "ram": "4 GB",
+      "almacenamiento": "128GB",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "6000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "No especificada",
+      "conectividad": [
+        "5G",
+        "WiFi ac",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "MicroSD hasta 2TB",
+        "Jack 3.5 mm",
+        "Radio FM",
+        "Infrarrojo"
+      ]
+    }
+  },
+  {
+    "id": "infinix-hot-60-pro",
+    "categoria": "celular",
+    "marca": "Infinix",
+    "modelo": "INFINIX HOT 60 PRO",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/celulares/infinix/infinix-hot-60-pro-silver.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Silver"
+        ],
+        "precio": 235,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "6.78\" AMOLED 144Hz",
+      "resolucion": "2436 × 1080 (FHD+)",
+      "procesador": "MediaTek Helio G200",
+      "ram": "8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "50 MP",
+      "camaraFrontal": "13 MP",
+      "bateria": "5160 mAh",
+      "cargaRapida": "45W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (XOS 15.1)",
+      "nfc": true,
+      "usb": "USB-C",
+      "proteccion": "IP65",
+      "conectividad": [
+        "4G",
+        "WiFi 5",
+        "Bluetooth 5.4",
+        "Dual SIM",
+        "NFC"
+      ]
+    }
+  },
+  {
+    "id": "xiaomi-redmi-a7-pro",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI REDMI A7 PRO",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-redmi-a7-pro-4-64-gb.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Green"
+        ],
+        "precio": 130,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 140,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-redmi-15",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI REDMI 15",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-redmi-15-6-128-gb.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Gray",
+          "Purple"
+        ],
+        "precio": 195,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Gray",
+          "Purple"
+        ],
+        "precio": 225,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-redmi-15c",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI REDMI 15C",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-redmi-15c-4-128-gb.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Blue",
+          "Orange"
+        ],
+        "precio": 160,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 175,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 195,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-14",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 14",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-14-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Blue",
+          "Green"
+        ],
+        "precio": 230,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-14-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 14 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-14-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 250,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-14s",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 14S",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-14s-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Purple"
+        ],
+        "precio": 240,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-14-pro",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 14 PRO+",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-14-pro-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Dorado"
+        ],
+        "precio": 340,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black"
+        ],
+        "precio": 445,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-15",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 15",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-15-6-128-gb.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Green"
+        ],
+        "precio": 215,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Green",
+          "Purple"
+        ],
+        "precio": 240,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Azul",
+          "Black",
+          "Morado"
+        ],
+        "precio": 270,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-15-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 15 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-15-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Purple"
+        ],
+        "precio": 290,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-15-pro",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 15 PRO",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-15-pro-plus-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Titanium"
+        ],
+        "precio": 295,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Titanium"
+        ],
+        "precio": 360,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-15-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 15 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-15-pro-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Titanium"
+        ],
+        "precio": 355,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Purple",
+          "Titanium"
+        ],
+        "precio": 370,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Titanium"
+        ],
+        "precio": 435,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-note-15-pro-plus",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI NOTE 15 PRO+",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-note-15-pro-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Mocha Brown"
+        ],
+        "precio": 415,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Mocha Brown"
+        ],
+        "precio": 435,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Mocha Brown"
+        ],
+        "precio": 480,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-c81-pro",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO C81 PRO",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-c81-pro-4-128-gb.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Gold",
+          "Green"
+        ],
+        "precio": 155,
+        "stock": true
+      },
+      {
+        "ram": "4GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Green"
+        ],
+        "precio": 185,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-c85",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO C85",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-c85-6-128-gb.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Purple"
+        ],
+        "precio": 170,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Purple"
+        ],
+        "precio": 195,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-m7",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO M7",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-m7-6-128-gb.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "Silver"
+        ],
+        "precio": 175,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Silver"
+        ],
+        "precio": 210,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-m8s-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO M8S 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-m8s-5g-6-128-gb.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Black",
+          "White"
+        ],
+        "precio": 250,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "White"
+        ],
+        "precio": 275,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-m8-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO M8 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-m8-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Silver"
+        ],
+        "precio": 255,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Silver"
+        ],
+        "precio": 300,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-m8-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO M8 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-m8-pro-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Silver"
+        ],
+        "precio": 320,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Green",
+          "Silver"
+        ],
+        "precio": 385,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-x7-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO X7 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-x7-pro-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 390,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 420,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-x8-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO X8 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-x8-pro-5g-8-256-gb.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Green",
+          "White"
+        ],
+        "precio": 400,
+        "stock": true
+      },
+      {
+        "ram": "8GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "White"
+        ],
+        "precio": 420,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Green",
+          "White"
+        ],
+        "precio": 475,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-x8-pro-max-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO X8 PRO MAX 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-x8-pro-max-5g-12-256-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue",
+          "Orange",
+          "White"
+        ],
+        "precio": 520,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Blue",
+          "White"
+        ],
+        "precio": 580,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-f7-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO F7 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-f7-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Plata"
+        ],
+        "precio": 525,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-f8-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO F8 PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-f8-pro-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Negro",
+          "Titanium Silver"
+        ],
+        "precio": 670,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-poco-f8-ultra-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI POCO F8 ULTRA 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    },
+    "imagen": "/images/productos/xiaomi/xiaomi-poco-f8-ultra-5g-12-256-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Black",
+          "Blue"
+        ],
+        "precio": 800,
+        "stock": true
+      },
+      {
+        "ram": "16GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Blue"
+        ],
+        "precio": 910,
+        "stock": true
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-15t-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI 15T 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-15t-5g-12-256-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 540,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 680,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-15t-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI 15T PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-15t-pro-5g-12-256-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 720,
+        "stock": true
+      },
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Mocha Gold"
+        ],
+        "precio": 840,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-17t-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI 17T 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-17t-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Negro",
+          "Violeta"
+        ],
+        "precio": 750,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-17t-pro-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI 17T PRO 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-17t-pro-5g-12-512-gb.png",
+    "variantes": [
+      {
+        "ram": "12GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Azul",
+          "Negro"
+        ],
+        "precio": 875,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "xiaomi-17-ultra-5g",
+    "categoria": "celular",
+    "marca": "Xiaomi",
+    "modelo": "XIAOMI 17 ULTRA 5G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/xiaomi/xiaomi-17-ultra-5g-16-512-gb.png",
+    "variantes": [
+      {
+        "ram": "16GB",
+        "almacenamiento": "512GB",
+        "colores": [
+          "Black",
+          "Green"
+        ],
+        "precio": 1395,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "",
+      "resolucion": "",
+      "procesador": "",
+      "ram": "",
+      "almacenamiento": "",
+      "camaraTrasera": "",
+      "camaraFrontal": "",
+      "bateria": "",
+      "cargaRapida": "",
+      "cargaInalambrica": "",
+      "so": "",
+      "nfc": true,
+      "usb": "",
+      "proteccion": "",
+      "conectividad": []
+    }
+  },
+  {
+    "id": "samsung-tab-a11-x135g",
+    "categoria": "tablet",
+    "marca": "Samsung",
+    "modelo": "Galaxy Tab A11 X135G",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/tablets/samsung/galaxy-tab-a11-x135g-gray.png",
+    "variantes": [
+      {
+        "ram": "4GB",
+        "almacenamiento": "64GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 210,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "8.7\" TFT LCD 90Hz",
+      "resolucion": "1340 × 800 (WXGA+)",
+      "procesador": "Octa-Core 2.2 GHz + 2.0 GHz",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "5 MP",
+      "bateria": "5100 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "4G LTE",
+        "WiFi ac",
+        "Bluetooth 5.3",
+        "GPS",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB"
+      ]
+    }
+  },
+  {
+    "id": "samsung-tab-a11-sm-x133",
+    "categoria": "tablet",
+    "marca": "Samsung",
+    "modelo": "Galaxy Tab A11 SM-X133",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/tablets/samsung/galaxy-tab-a11-sm-x133-gray.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 230,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "8.7\" TFT LCD 90Hz",
+      "resolucion": "1340 × 800 (WXGA+)",
+      "procesador": "Octa-Core 2.2 GHz + 2.0 GHz",
+      "ram": "4 GB / 8 GB",
+      "almacenamiento": "64GB / 128GB",
+      "camaraTrasera": "8 MP AF",
+      "camaraFrontal": "5 MP",
+      "bateria": "5100 mAh",
+      "cargaRapida": "15W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "WiFi ac",
+        "Bluetooth 5.3",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB"
+      ]
+    }
+  },
+  {
+    "id": "samsung-tab-a11-plus-x236b",
+    "categoria": "tablet",
+    "marca": "Samsung",
+    "modelo": "Galaxy Tab A11+ X236B",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/tablets/samsung/galaxy-tab-a11-plus-gray.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Gray",
+          "Silver"
+        ],
+        "precio": 340,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "10.9\" TFT LCD 90Hz",
+      "resolucion": "2304 × 1440 (WUXGA+)",
+      "procesador": "MediaTek Dimensity 7300",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "8000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Sin certificación IP",
+      "conectividad": [
+        "5G",
+        "WiFi 6",
+        "Bluetooth 5.3",
+        "GPS",
+        "MicroSD hasta 2 TB"
+      ]
+    }
+  },
+  {
+    "id": "samsung-tab-s10-lite",
+    "categoria": "tablet",
+    "marca": "Samsung",
+    "modelo": "Galaxy Tab S10 Lite X400",
+    "garantia": "3 meses",
+    "caracteristicas": [
+      "Incluye funda"
+    ],
+    "imagen": "/images/tablets/samsung/galaxy-tab-s10-lite-gray.png",
+    "variantes": [
+      {
+        "ram": "6GB",
+        "almacenamiento": "128GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 430,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "10.9\" TFT LCD 90Hz",
+      "resolucion": "2304 × 1440 (WUXGA+)",
+      "procesador": "Exynos 1380",
+      "ram": "6 GB / 8 GB",
+      "almacenamiento": "128GB / 256GB",
+      "camaraTrasera": "13 MP",
+      "camaraFrontal": "12 MP Ultra Wide",
+      "bateria": "8000 mAh",
+      "cargaRapida": "25W",
+      "cargaInalambrica": "No",
+      "so": "Android 16 (One UI 8.5)",
+      "nfc": false,
+      "usb": "USB-C 2.0",
+      "proteccion": "Cuerpo de aluminio",
+      "conectividad": [
+        "WiFi 6",
+        "Bluetooth 5.3",
+        "MicroSD hasta 2 TB",
+        "S Pen incluido"
+      ]
+    }
+  },
+  {
+    "id": "xiaomi-redmi-pad-se",
+    "categoria": "tablet",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Pad SE",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/tablets/xiaomi/xiaomi-redmi-pad-se-purple.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Purple"
+        ],
+        "precio": 255,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "11\" IPS LCD 90Hz",
+      "resolucion": "1920 × 1200 (FHD+, 207 ppi)",
+      "procesador": "Qualcomm Snapdragon 680 (6 nm)",
+      "ram": "4 GB / 6 GB / 8 GB LPDDR4X",
+      "almacenamiento": "128GB eMMC 5.1",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "8000 mAh",
+      "cargaRapida": "10W",
+      "cargaInalambrica": "No",
+      "so": "Android 13 (MIUI Pad 14, actualizable a HyperOS)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Cuerpo unibody de aluminio",
+      "conectividad": [
+        "WiFi 5",
+        "Bluetooth 5.0",
+        "Jack 3.5 mm",
+        "MicroSD hasta 1 TB",
+        "Dolby Atmos",
+        "4 Altavoces"
+      ]
+    }
+  },
+  {
+    "id": "xiaomi-redmi-pad-2",
+    "categoria": "tablet",
+    "marca": "Xiaomi",
+    "modelo": "Redmi Pad 2",
+    "garantia": "3 meses",
+    "caracteristicas": [],
+    "imagen": "/images/productos/tablets/xiaomi/xiaomi-redmi-pad-2-gray.png",
+    "variantes": [
+      {
+        "ram": "8GB",
+        "almacenamiento": "256GB",
+        "colores": [
+          "Gray"
+        ],
+        "precio": 270,
+        "stock": true
+      }
+    ],
+    "specs": {
+      "pantalla": "11\" IPS LCD 90Hz",
+      "resolucion": "2560 × 1600 (2.5K, 274 ppi)",
+      "procesador": "MediaTek Helio G100 Ultra",
+      "ram": "4 GB / 6 GB / 8 GB LPDDR4X",
+      "almacenamiento": "128GB / 256GB UFS 2.2",
+      "camaraTrasera": "8 MP",
+      "camaraFrontal": "5 MP",
+      "bateria": "9000 mAh",
+      "cargaRapida": "18W",
+      "cargaInalambrica": "No",
+      "so": "Android 15 (HyperOS 2)",
+      "nfc": false,
+      "usb": "USB-C",
+      "proteccion": "Cuerpo unibody de aluminio",
+      "conectividad": [
+        "WiFi 5",
+        "Bluetooth 5.3",
+        "Jack 3.5 mm",
+        "MicroSD hasta 2 TB",
+        "Dolby Atmos",
+        "4 Altavoces"
+      ]
+    }
+  }
+]

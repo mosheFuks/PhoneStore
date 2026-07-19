@@ -1,0 +1,306 @@
+/* ---- Backdrop ---- */
+.compare-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* ---- Modal (mobile: sheet desde abajo) ---- */
+.compare-modal {
+  background: var(--color-surface);
+  width: 100%;
+  max-height: 90dvh;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (min-width: 600px) {
+  .compare-modal__backdrop {
+    align-items: center;
+    padding: 1rem;
+  }
+  .compare-modal {
+    max-width: 920px;
+    border-radius: 12px;
+    max-height: 85dvh;
+  }
+}
+
+/* ---- Header ---- */
+.compare-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  flex-shrink: 0;
+}
+
+.compare-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.compare-modal__close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-text);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  flex-shrink: 0;
+}
+
+.compare-modal__close:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.compare-modal__close:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---- Scrollable area ---- */
+.compare-modal__scroll {
+  overflow: auto;
+  flex: 1;
+  padding: 0 0.75rem 1.25rem;
+}
+
+/* ---- Tabla ---- */
+.compare-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--font-body);
+  table-layout: fixed;
+}
+
+/* Columna de etiquetas — ancha para "ALMACENAMIENTO" */
+.compare-table__label-col {
+  width: 108px;
+}
+
+/* Columna de cada producto */
+.compare-table__product-col {
+  text-align: center;
+  padding: 1rem 0.5rem 0.75rem;
+  vertical-align: top;
+  border-top: 3px solid transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: border-top-color 0.15s ease;
+}
+
+/* Columna del ganador: borde lima en la parte superior */
+.compare-table__product-col--winner {
+  border-top-color: var(--color-accent);
+  background: rgba(198, 255, 61, 0.03);
+}
+
+.compare-table__img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 0.5rem;
+  border-radius: 8px;
+  background: #1e2228;
+}
+
+.compare-table__img-placeholder {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.5rem;
+  border-radius: 8px;
+  background: #1e2228;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: rgba(198, 255, 61, 0.25);
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.compare-table__brand {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.compare-table__model {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.25;
+  margin-top: 0.2rem;
+}
+
+/* Badge "★ GANADOR" arriba de la imagen */
+.compare-table__ganador-badge {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.2rem 0.6rem;
+  background: var(--color-accent);
+  color: #0B0D10;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+/* Contador de victorias debajo del modelo */
+.compare-table__wins-count {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.63rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---- Filas alternadas ---- */
+tbody tr:nth-child(even) .compare-table__cell,
+tbody tr:nth-child(even) .compare-table__attr {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+/* Celda de atributo (izquierda) */
+.compare-table__attr {
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  vertical-align: middle;
+  padding: 0.7rem 0.5rem 0.7rem 0;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* Celda de dato */
+.compare-table__cell {
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.7rem 0.5rem;
+  font-size: 0.88rem;
+  color: var(--color-text);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  line-height: 1.35;
+}
+
+/* Precio (mayor peso visual) */
+.compare-table__cell--price {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+/* Ganador: fondo sutil + texto lima */
+.compare-table__cell--winner {
+  color: var(--color-accent);
+  font-weight: 600;
+  background: rgba(198, 255, 61, 0.06);
+}
+
+/* Etiqueta "↓ más barato" / "↑ más RAM" dentro de la celda ganadora */
+.compare-cell__label {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  opacity: 0.7;
+}
+
+/* Sin stock */
+.compare-table__cell--bad {
+  color: #f87171;
+}
+
+/* Texto secundario (categoría, colores) */
+.compare-table__cell--muted {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+/* Botón WhatsApp por producto en el modal */
+.compare-table__wsp-btn {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.3rem 0.85rem;
+  background: #25D366;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: opacity 0.15s ease;
+}
+
+.compare-table__wsp-btn:hover {
+  opacity: 0.88;
+}
+
+.compare-table__wsp-btn:focus-visible {
+  outline: 2px solid #25D366;
+  outline-offset: 2px;
+}
+
+/* Lista de características */
+.compare-table__features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.compare-table__features li {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  padding-left: 0.8rem;
+  position: relative;
+  line-height: 1.4;
+}
+
+.compare-table__features li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+}
